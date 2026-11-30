@@ -40,7 +40,6 @@
 
    -    Always follow Explore → Plan → Code → Commit instead of jumping directly into coding.
 */
-
 /*
 =>  CONTEXT MANAGEMENT IN CLAUDE CODE
 1)  Context Window:

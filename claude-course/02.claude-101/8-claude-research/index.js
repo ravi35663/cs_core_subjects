@@ -1,8 +1,7 @@
 // => # Claude Research
 /*
 =>  What is Research?
-    -   **Research** turns Claude from a normal conversational assistant into a 
-        **systematic investigator**.
+    -   **Research** turns Claude from a normal conversational assistant into a **systematic investigator**.
 
 =>  Instead of doing one search, Claude:
     - Plans what it needs to investigate

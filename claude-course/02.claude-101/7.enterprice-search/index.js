@@ -54,7 +54,6 @@
     - "Find documents and discussions about the marketing campaign."
     - "Summarize contributions to the Infrastructure initiative."
 
-
 => How Enterprise Search Works
     -   When you ask a question, Claude:
         1. Searches connected company sources

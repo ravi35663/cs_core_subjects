@@ -138,16 +138,14 @@ SUBAGENTS IN CLAUDE CODE
 MCP (MODEL CONTEXT PROTOCOL) IN CLAUDE CODE
 
 1. What is MCP?
-   - MCP is an open standard that connects Claude Code to external tools
-     and data sources.
-   - It bridges the gap between your codebase and external systems
-     such as databases, productivity apps, and public repositories.
-   - Claude automatically identifies when external tools can help
-     answer a query or complete a task.
+   - MCP is an open standard that connects Claude Code to external tools and data sources.
+   - It bridges the gap between your codebase and external systems such as databases, productivity apps, 
+      and public repositories.
+
+   - Claude automatically identifies when external tools can help answer a query or complete a task.
 
 2. What Are Tools in Agentic AI?
-   - Tools allow AI agents to perform actions instead of just generating
-     text responses.
+   - Tools allow AI agents to perform actions instead of just generating text responses.
    - They help agents interact with external systems and complete tasks.
 
 3. What Can MCP Do? (Examples)
@@ -157,8 +155,7 @@ MCP (MODEL CONTEXT PROTOCOL) IN CLAUDE CODE
       - Retrieve project details, issues, and tickets.
 
       Example:
-      "Get the details of Linear ticket MEN-12 and explain
-       its requirements."
+      "Get the details of Linear ticket MEN-12 and explain its requirements."
 
    B. Context7 MCP:
       - Provides up-to-date documentation for dependencies.
@@ -216,15 +213,13 @@ MCP (MODEL CONTEXT PROTOCOL) IN CLAUDE CODE
 7. MCP vs Skills:
    - MCP: Connects Claude to external tools and data sources.
    - Skills: Provide specialized instructions and workflows.
-   - Skills initially load their name and description; full
-     instructions are loaded when Claude determines they are needed.
+   - Skills initially load their name and description; full instructions are loaded when Claude determines they are needed.
    - Useful for reducing unnecessary context consumption.
 
 8. Tool Search Mode:
-   - When MCP tool definitions exceed 10% of the context window,
-     Claude Code automatically switches to tool search mode.
-   - It discovers relevant tools on demand, although discovery
-     may be less reliable.
+   - When MCP tool definitions exceed 10% of the context window, Claude Code automatically switches to 
+      tool search mode.
+   - It discovers relevant tools on demand, although discovery may be less reliable.
 
 9. KEY TAKEAWAY:
    - MCP connects Claude Code with external systems.

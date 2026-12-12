@@ -34,3 +34,4 @@ A personal learning repository. Code is mostly standalone JavaScript snippets an
 - Use the `dsa-problem` skill when adding a new DSA implementation.
 - Use the `course-notes` skill when writing course lessons in block-comment form.
 - Use the `code-reviewer` subagent for read-only reviews of changes.
+- Use the `code-to-notes` subagent to convert code files (any language) into `.md` notes.

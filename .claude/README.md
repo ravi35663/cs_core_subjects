@@ -12,6 +12,7 @@ This folder tells Claude Code how to work in this repository. Claude Code reads 
 | `skills/dsa-problem/SKILL.md` | yes | when relevant | Instructions for adding a DSA implementation to `02.dsa/`. |
 | `skills/course-notes/SKILL.md` | yes | when relevant | Instructions for writing `claude-course/` lesson notes. |
 | `agents/code-reviewer.md` | yes | when used | A read-only subagent that reviews changes without editing files. |
+| `agents/code-to-notes.md` | yes | when used | A subagent that converts code files (any language) into corrected, interview-ready `.md` notes. |
 | `commands/new-dsa.md` | yes | when you type `/new-dsa` | A custom slash command: `/new-dsa <topic-folder> <file-name>`. |
 | `README.md` | yes | never | This guide. |
 
@@ -41,6 +42,11 @@ This folder tells Claude Code how to work in this repository. Claude Code reads 
 - A subagent runs in its own context window and returns only a summary, which keeps the main session clean.
 - `tools:` limits what it can use. This one can read and search, and run only read-only commands.
 - Ask for it by name, e.g. "use the code-reviewer agent to review my changes".
+
+### `agents/code-to-notes.md` — subagent
+- Converts `.js`, `.ts`, or any other source file into a `.md` note next to it, keeping every statement and example.
+- Fixes wrong or half-explained points (marked `> Correction:`) and adds short interview-focused details.
+- Ask for it by name, e.g. "use the code-to-notes agent on 00.languages/01.javascript/4.events".
 
 ### `commands/new-dsa.md` — slash command
 - A file in `commands/` becomes a slash command named after the file.

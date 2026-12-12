@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="800" height="360" fill="#ffffff"/>
+<text x="400" y="32" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">Resource limits: no process can take everything</text>
+<text x="20" y="64" font-size="14" fill="#334155" text-anchor="start">A buggy app wants 100% of every resource. The OS caps it:</text>
+<text x="20" y="105" font-size="15" fill="#0f172a" text-anchor="start" font-weight="bold">CPU</text>
+<rect x="160" y="84" width="560" height="30" rx="6" fill="#f1f5f9" stroke="none" stroke-width="2"/>
+<rect x="160" y="84" width="280" height="30" rx="6" fill="#f59e0b" stroke="none" stroke-width="2"/>
+<rect x="440" y="84" width="280" height="30" rx="6" fill="#fca5a5" stroke="none" stroke-width="2"/>
+<text x="580.0" y="104" font-size="13" fill="#991b1b" text-anchor="middle" font-weight="bold">blocked</text>
+<line x1="440" y1="78" x2="440" y2="120" stroke="#991b1b" stroke-width="3"/>
+<text x="20" y="155" font-size="15" fill="#0f172a" text-anchor="start" font-weight="bold">Memory</text>
+<rect x="160" y="134" width="560" height="30" rx="6" fill="#f1f5f9" stroke="none" stroke-width="2"/>
+<rect x="160" y="134" width="336" height="30" rx="6" fill="#f59e0b" stroke="none" stroke-width="2"/>
+<rect x="496" y="134" width="224" height="30" rx="6" fill="#fca5a5" stroke="none" stroke-width="2"/>
+<text x="608.0" y="154" font-size="13" fill="#991b1b" text-anchor="middle" font-weight="bold">blocked</text>
+<line x1="496" y1="128" x2="496" y2="170" stroke="#991b1b" stroke-width="3"/>
+<text x="20" y="205" font-size="15" fill="#0f172a" text-anchor="start" font-weight="bold">Processes</text>
+<rect x="160" y="184" width="560" height="30" rx="6" fill="#f1f5f9" stroke="none" stroke-width="2"/>
+<rect x="160" y="184" width="224" height="30" rx="6" fill="#f59e0b" stroke="none" stroke-width="2"/>
+<rect x="384" y="184" width="336" height="30" rx="6" fill="#fca5a5" stroke="none" stroke-width="2"/>
+<text x="552.0" y="204" font-size="13" fill="#991b1b" text-anchor="middle" font-weight="bold">blocked</text>
+<line x1="384" y1="178" x2="384" y2="220" stroke="#991b1b" stroke-width="3"/>
+<text x="20" y="255" font-size="15" fill="#0f172a" text-anchor="start" font-weight="bold">Open files</text>
+<rect x="160" y="234" width="560" height="30" rx="6" fill="#f1f5f9" stroke="none" stroke-width="2"/>
+<rect x="160" y="234" width="392" height="30" rx="6" fill="#f59e0b" stroke="none" stroke-width="2"/>
+<rect x="552" y="234" width="168" height="30" rx="6" fill="#fca5a5" stroke="none" stroke-width="2"/>
+<text x="636.0" y="254" font-size="13" fill="#991b1b" text-anchor="middle" font-weight="bold">blocked</text>
+<line x1="552" y1="228" x2="552" y2="270" stroke="#991b1b" stroke-width="3"/>
+<rect x="160" y="292" width="16" height="16" rx="3" fill="#f59e0b" stroke="none" stroke-width="2"/>
+<text x="182" y="305" font-size="14" fill="#0f172a" text-anchor="start">Allowed use</text>
+<rect x="360" y="292" width="16" height="16" rx="3" fill="#fca5a5" stroke="none" stroke-width="2"/>
+<text x="382" y="305" font-size="14" fill="#0f172a" text-anchor="start">Blocked by limit</text>
+<text x="400" y="342" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="bold">Linux: cgroups limit and monitor resource usage.</text>
+</svg>

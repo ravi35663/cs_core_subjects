@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="370" viewBox="0 0 820 370" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="820" height="370" fill="#ffffff"/>
+<text x="410" y="32" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">Multi-core: many threads run at the SAME instant</text>
+<rect x="20" y="55" width="360" height="300" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<text x="200" y="82" font-size="15" fill="#1d4ed8" text-anchor="middle" font-weight="bold">CPU with 4 cores  (running now)</text>
+<rect x="40" y="100" width="150" height="105" rx="10" fill="#ffffff" stroke="#3b82f6" stroke-width="2"/>
+<text x="115" y="128" font-size="15" fill="#1d4ed8" text-anchor="middle" font-weight="bold">Core 1</text>
+<rect x="55" y="145" width="120" height="42" rx="8" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="115" y="172" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">Browser</text>
+<rect x="210" y="100" width="150" height="105" rx="10" fill="#ffffff" stroke="#3b82f6" stroke-width="2"/>
+<text x="285" y="128" font-size="15" fill="#1d4ed8" text-anchor="middle" font-weight="bold">Core 2</text>
+<rect x="225" y="145" width="120" height="42" rx="8" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="285" y="172" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">Editor</text>
+<rect x="40" y="225" width="150" height="105" rx="10" fill="#ffffff" stroke="#3b82f6" stroke-width="2"/>
+<text x="115" y="253" font-size="15" fill="#1d4ed8" text-anchor="middle" font-weight="bold">Core 3</text>
+<rect x="55" y="270" width="120" height="42" rx="8" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="115" y="297" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">Compiler</text>
+<rect x="210" y="225" width="150" height="105" rx="10" fill="#ffffff" stroke="#3b82f6" stroke-width="2"/>
+<text x="285" y="253" font-size="15" fill="#1d4ed8" text-anchor="middle" font-weight="bold">Core 4</text>
+<rect x="225" y="270" width="120" height="42" rx="8" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="285" y="297" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">Music</text>
+<rect x="420" y="55" width="380" height="300" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+<text x="610" y="82" font-size="15" fill="#b45309" text-anchor="middle" font-weight="bold">Waiting  (not on any core)</text>
+<rect x="440" y="98" width="340" height="33" rx="8" fill="#fde68a" stroke="none" stroke-width="2"/>
+<text x="455" y="120" font-size="14" fill="#78350f" text-anchor="start">Terminal - keyboard input</text>
+<rect x="440" y="139" width="340" height="33" rx="8" fill="#fde68a" stroke="none" stroke-width="2"/>
+<text x="455" y="161" font-size="14" fill="#78350f" text-anchor="start">Chat app - network</text>
+<rect x="440" y="180" width="340" height="33" rx="8" fill="#fde68a" stroke="none" stroke-width="2"/>
+<text x="455" y="202" font-size="14" fill="#78350f" text-anchor="start">Database - disk</text>
+<rect x="440" y="221" width="340" height="33" rx="8" fill="#fde68a" stroke="none" stroke-width="2"/>
+<text x="455" y="243" font-size="14" fill="#78350f" text-anchor="start">Clock - timer</text>
+<rect x="440" y="262" width="340" height="33" rx="8" fill="#fde68a" stroke="none" stroke-width="2"/>
+<text x="455" y="284" font-size="14" fill="#78350f" text-anchor="start">Mail - network</text>
+<rect x="440" y="303" width="340" height="33" rx="8" fill="#fde68a" stroke="none" stroke-width="2"/>
+<text x="455" y="325" font-size="14" fill="#78350f" text-anchor="start">+ 100 background services</text>
+</svg>

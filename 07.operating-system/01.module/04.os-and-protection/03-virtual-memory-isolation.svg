@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="390" viewBox="0 0 800 390" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="800" height="390" fill="#ffffff"/>
+<text x="400" y="32" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">Each process gets its own private virtual memory</text>
+<rect x="30" y="60" width="200" height="90" rx="10" fill="#dbeafe" stroke="#3b82f6" stroke-width="2.5"/>
+<text x="130.0" y="101.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Process A</text>
+<text x="130.0" y="123.0" font-size="13" fill="#334155" text-anchor="middle">virtual addr 0x1000</text>
+<rect x="30" y="180" width="200" height="90" rx="10" fill="#ffedd5" stroke="#f97316" stroke-width="2.5"/>
+<text x="130.0" y="221.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Process B</text>
+<text x="130.0" y="243.0" font-size="13" fill="#334155" text-anchor="middle">virtual addr 0x1000</text>
+<rect x="540" y="55" width="240" height="230" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<text x="660" y="82" font-size="15" fill="#334155" text-anchor="middle" font-weight="bold">Physical memory (RAM)</text>
+<rect x="560" y="98" width="200" height="42" rx="6" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="660.0" y="123.9" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">X : A's data</text>
+<rect x="560" y="152" width="200" height="42" rx="6" fill="#6366f1" stroke="none" stroke-width="2"/>
+<text x="660.0" y="177.9" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">OS kernel memory</text>
+<rect x="560" y="206" width="200" height="42" rx="6" fill="#f97316" stroke="none" stroke-width="2"/>
+<text x="660.0" y="231.9" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">Y : B's data</text>
+<line x1="232" y1="105" x2="556" y2="119" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="395" y="100" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold">page table maps to X</text>
+<line x1="232" y1="225" x2="556" y2="227" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="395" y="216" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold">page table maps to Y</text>
+<rect x="20" y="302" width="760" height="70" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="40" y="332" font-size="14" fill="#0f172a" text-anchor="start">Same virtual address 0x1000, but different physical memory.</text>
+<text x="40" y="356" font-size="14" fill="#0f172a" text-anchor="start" font-weight="bold">Touching forbidden memory -&gt; CPU fault -&gt; OS stops it (segmentation fault).</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="720" height="380" fill="#ffffff"/>
+<rect x="10" y="10" width="700" height="360" rx="18" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="30" y="42" font-size="18" fill="#334155" text-anchor="start" font-weight="bold">Apps OPEN</text>
+<text x="135" y="42" font-size="14" fill="#475569" text-anchor="start">Browser, Editor, Terminal, Database, Music, background services...</text>
+<rect x="45" y="60" width="630" height="295" rx="16" fill="#e0e7ff" stroke="#6366f1" stroke-width="2"/>
+<text x="65" y="90" font-size="18" fill="#3730a3" text-anchor="start" font-weight="bold">Processes EXIST</text>
+<text x="225" y="90" font-size="14" fill="#3730a3" text-anchor="start">(each app = one or more processes)</text>
+<rect x="80" y="108" width="560" height="232" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="100" y="138" font-size="18" fill="#92400e" text-anchor="start" font-weight="bold">Threads READY or WAITING</text>
+<text x="100" y="160" font-size="14" fill="#92400e" text-anchor="start">waiting for CPU time, input, disk, network, timer...</text>
+<rect x="150" y="175" width="420" height="150" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+<text x="360" y="205" font-size="18" fill="#166534" text-anchor="middle" font-weight="bold">Threads RUNNING on CPU</text>
+<text x="360" y="227" font-size="14" fill="#166534" text-anchor="middle">right now, at this exact instant (one per core)</text>
+<rect x="170" y="250" width="80" height="52" rx="8" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="210" y="272" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">Core 1</text>
+<text x="210" y="291" font-size="12" fill="#fff" text-anchor="middle">thread 1</text>
+<rect x="270" y="250" width="80" height="52" rx="8" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="310" y="272" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">Core 2</text>
+<text x="310" y="291" font-size="12" fill="#fff" text-anchor="middle">thread 2</text>
+<rect x="370" y="250" width="80" height="52" rx="8" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="410" y="272" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">Core 3</text>
+<text x="410" y="291" font-size="12" fill="#fff" text-anchor="middle">thread 3</text>
+<rect x="470" y="250" width="80" height="52" rx="8" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="510" y="272" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">Core 4</text>
+<text x="510" y="291" font-size="12" fill="#fff" text-anchor="middle">thread 4</text>
+</svg>

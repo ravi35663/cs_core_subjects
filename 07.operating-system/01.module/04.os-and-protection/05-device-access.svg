@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="305" viewBox="0 0 820 305" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="820" height="305" fill="#ffffff"/>
+<text x="410" y="28" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">Apps reach devices only through the OS</text>
+<rect x="15" y="80" width="145" height="90" rx="10" fill="#dbeafe" stroke="#3b82f6" stroke-width="2.5"/>
+<text x="87.5" y="121.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">App</text>
+<text x="87.5" y="143.0" font-size="13" fill="#334155" text-anchor="middle">asks for camera</text>
+<line x1="160" y1="125" x2="173" y2="125" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="175" y="80" width="145" height="90" rx="10" fill="#fef3c7" stroke="#f59e0b" stroke-width="2.5"/>
+<text x="247.5" y="121.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">System call</text>
+<text x="247.5" y="143.0" font-size="13" fill="#334155" text-anchor="middle">controlled request</text>
+<line x1="320" y1="125" x2="333" y2="125" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="335" y="80" width="145" height="90" rx="10" fill="#e0e7ff" stroke="#6366f1" stroke-width="2.5"/>
+<text x="407.5" y="121.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">OS checks</text>
+<text x="407.5" y="143.0" font-size="13" fill="#334155" text-anchor="middle">validate + permission</text>
+<line x1="480" y1="125" x2="493" y2="125" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="495" y="80" width="145" height="90" rx="10" fill="#e0e7ff" stroke="#6366f1" stroke-width="2.5"/>
+<text x="567.5" y="121.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Driver</text>
+<text x="567.5" y="143.0" font-size="13" fill="#334155" text-anchor="middle">controlled I/O path</text>
+<line x1="640" y1="125" x2="653" y2="125" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="655" y="80" width="145" height="90" rx="10" fill="#dcfce7" stroke="#22c55e" stroke-width="2.5"/>
+<text x="727.5" y="121.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Device</text>
+<text x="727.5" y="143.0" font-size="13" fill="#334155" text-anchor="middle">does the work</text>
+<path d="M87,78 Q410,20 727,78" fill="none" stroke="#ef4444" stroke-width="2.5" stroke-dasharray="7 6"/>
+<line x1="243" y1="47" x2="261" y2="65" stroke="#ef4444" stroke-width="4"/>
+<line x1="243" y1="65" x2="261" y2="47" stroke="#ef4444" stroke-width="4"/>
+<text x="410" y="66" font-size="13" fill="#991b1b" text-anchor="middle" font-weight="bold">direct control is blocked</text>
+<path d="M727,172 Q410,260 87,172" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="410" y="240" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold">result returns to the app</text>
+<text x="410" y="285" font-size="14" fill="#334155" text-anchor="middle">Drivers, permission checks, system calls, and controlled I/O paths keep devices safe.</text>
+</svg>

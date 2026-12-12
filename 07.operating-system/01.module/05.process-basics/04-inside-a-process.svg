@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="395" viewBox="0 0 800 395" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="800" height="395" fill="#ffffff"/>
+<text x="400.0" y="32" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">Inside a process</text>
+<rect x="15" y="50" width="770" height="300" rx="10" fill="#e0e7ff" stroke="#6366f1" stroke-width="2.5"/>
+<text x="35" y="76" font-size="16" fill="#3730a3" text-anchor="start" font-weight="bold">Process</text>
+<rect x="35" y="90" width="230" height="245" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="150" y="115" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold">1. Memory</text>
+<rect x="50" y="128" width="200" height="32" rx="6" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="150.0" y="148.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Code / text</text>
+<rect x="50" y="168" width="200" height="32" rx="6" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="150.0" y="188.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Data</text>
+<rect x="50" y="208" width="200" height="32" rx="6" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="150.0" y="228.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Heap</text>
+<rect x="50" y="248" width="200" height="32" rx="6" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="150.0" y="268.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Stack</text>
+<rect x="285" y="90" width="230" height="245" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="400" y="115" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold">2. Execution state</text>
+<rect x="300" y="128" width="200" height="32" rx="6" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="400.0" y="148.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Program counter</text>
+<rect x="300" y="168" width="200" height="32" rx="6" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="400.0" y="188.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Stack pointer</text>
+<rect x="300" y="208" width="200" height="32" rx="6" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="400.0" y="228.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Registers</text>
+<rect x="535" y="90" width="230" height="245" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="650" y="115" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold">3. Resources, identity</text>
+<rect x="550" y="128" width="200" height="32" rx="6" fill="#f59e0b" stroke="none" stroke-width="2"/>
+<text x="650.0" y="148.55" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold">File descriptors</text>
+<rect x="550" y="168" width="200" height="32" rx="6" fill="#f59e0b" stroke="none" stroke-width="2"/>
+<text x="650.0" y="188.55" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold">Sockets</text>
+<rect x="550" y="208" width="200" height="32" rx="6" fill="#f59e0b" stroke="none" stroke-width="2"/>
+<text x="650.0" y="228.55" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold">Signal handlers</text>
+<rect x="550" y="248" width="200" height="32" rx="6" fill="#f59e0b" stroke="none" stroke-width="2"/>
+<text x="650.0" y="268.55" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold">UID / GID, creds</text>
+<rect x="550" y="288" width="200" height="32" rx="6" fill="#f59e0b" stroke="none" stroke-width="2"/>
+<text x="650.0" y="308.55" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold">Resource limits</text>
+<text x="400.0" y="375" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="bold">Plus kernel metadata: PID, parent (PPID), resource usage</text>
+</svg>

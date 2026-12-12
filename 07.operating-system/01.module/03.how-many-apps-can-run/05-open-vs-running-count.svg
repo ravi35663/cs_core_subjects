@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="275" viewBox="0 0 760 275" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="760" height="275" fill="#ffffff"/>
+<text x="380" y="32" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">How many open apps are really using the CPU?</text>
+<text x="20" y="84" font-size="15" fill="#0f172a" text-anchor="start" font-weight="bold">Open</text>
+<rect x="160" y="60" width="560" height="36" rx="6" fill="#94a3b8" stroke="none" stroke-width="2"/>
+<text x="175" y="84" font-size="14" fill="#fff" text-anchor="start" font-weight="bold">Many processes open</text>
+<text x="20" y="136" font-size="15" fill="#0f172a" text-anchor="start" font-weight="bold">Waiting</text>
+<rect x="160" y="112" width="430" height="36" rx="6" fill="#f59e0b" stroke="none" stroke-width="2"/>
+<text x="175" y="136" font-size="14" fill="#fff" text-anchor="start" font-weight="bold">Most of them</text>
+<text x="20" y="188" font-size="15" fill="#0f172a" text-anchor="start" font-weight="bold">Runnable</text>
+<rect x="160" y="164" width="110" height="36" rx="6" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="282" y="188" font-size="14" fill="#0f172a" text-anchor="start">A few, ready for CPU</text>
+<text x="20" y="240" font-size="15" fill="#0f172a" text-anchor="start" font-weight="bold">Running now</text>
+<rect x="160" y="216" width="50" height="36" rx="6" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="222" y="240" font-size="14" fill="#0f172a" text-anchor="start">One per CPU core</text>
+</svg>

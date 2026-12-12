@@ -35,3 +35,4 @@ A personal learning repository. Code is mostly standalone JavaScript snippets an
 - Use the `course-notes` skill when writing course lessons in block-comment form.
 - Use the `code-reviewer` subagent for read-only reviews of changes.
 - Use the `code-to-notes` subagent to convert code files (any language) into `.md` notes.
+- Use the `text-to-notes` subagent (defined in `07.operating-system/.claude/agents/`) when the user pastes lesson text to turn into an `index.md` note with SVG diagrams (style reference: `07.operating-system/01.module/03.how-many-apps-can-run/`).

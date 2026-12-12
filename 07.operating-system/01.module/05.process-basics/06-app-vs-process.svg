@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="800" height="300" fill="#ffffff"/>
+<text x="400.0" y="32" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">One app, many processes</text>
+<rect x="15" y="52" width="770" height="200" rx="10" fill="#e0e7ff" stroke="#6366f1" stroke-width="2.5"/>
+<text x="35" y="80" font-size="16" fill="#3730a3" text-anchor="start" font-weight="bold">Browser app (what the user sees)</text>
+<rect x="35" y="100" width="113" height="80" rx="10" fill="#dcfce7" stroke="#22c55e" stroke-width="2"/>
+<text x="91" y="135" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold">Main</text>
+<text x="91" y="157" font-size="13" fill="#334155" text-anchor="middle">PID 500</text>
+<rect x="158" y="100" width="113" height="80" rx="10" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+<text x="214" y="135" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold">Tab 1</text>
+<text x="214" y="157" font-size="13" fill="#334155" text-anchor="middle">PID 501</text>
+<rect x="281" y="100" width="113" height="80" rx="10" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+<text x="337" y="135" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold">Tab 2</text>
+<text x="337" y="157" font-size="13" fill="#334155" text-anchor="middle">PID 502</text>
+<rect x="404" y="100" width="113" height="80" rx="10" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+<text x="460" y="135" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold">GPU</text>
+<text x="460" y="157" font-size="13" fill="#334155" text-anchor="middle">PID 503</text>
+<rect x="527" y="100" width="113" height="80" rx="10" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+<text x="583" y="135" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold">Network</text>
+<text x="583" y="157" font-size="13" fill="#334155" text-anchor="middle">PID 504</text>
+<rect x="650" y="100" width="113" height="80" rx="10" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+<text x="706" y="135" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold">Extension</text>
+<text x="706" y="157" font-size="13" fill="#334155" text-anchor="middle">PID 505</text>
+<text x="400.0" y="225" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="bold">Tabs, GPU, network, extensions: PPID 500 (the main process)</text>
+<rect x="220" y="270" width="16" height="16" rx="3" fill="#6366f1" stroke="none" stroke-width="2"/>
+<text x="242" y="283" font-size="14" fill="#0f172a" text-anchor="start">App: for users</text>
+<rect x="420" y="270" width="16" height="16" rx="3" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="442" y="283" font-size="14" fill="#0f172a" text-anchor="start">Process: for the OS</text>
+</svg>

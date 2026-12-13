@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440" font-family="Helvetica, Arial, sans-serif">
+<defs>
+<marker id="arrBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+<marker id="arrGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+</defs>
+<rect width="720" height="440" fill="#ffffff"/>
+<text x="360" y="30" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">Event flow for a click on button#child</text>
+
+<!-- nodes -->
+<rect x="260" y="50" width="200" height="40" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="360" y="76" font-size="15" fill="#334155" text-anchor="middle">window</text>
+<rect x="260" y="105" width="200" height="40" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="360" y="131" font-size="15" fill="#334155" text-anchor="middle">document</text>
+<rect x="260" y="160" width="200" height="40" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="360" y="186" font-size="15" fill="#334155" text-anchor="middle">html / body</text>
+<rect x="260" y="215" width="200" height="40" rx="8" fill="#e0e7ff" stroke="#6366f1" stroke-width="2"/>
+<text x="360" y="241" font-size="15" fill="#3730a3" text-anchor="middle">div#parent</text>
+<rect x="260" y="270" width="200" height="40" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+<text x="360" y="296" font-size="15" fill="#92400e" text-anchor="middle" font-weight="bold">button#child (target)</text>
+
+<!-- capture arrow -->
+<line x1="220" y1="60" x2="220" y2="285" stroke="#2563eb" stroke-width="4" marker-end="url(#arrBlue)"/>
+<text x="205" y="150" font-size="16" fill="#2563eb" text-anchor="end" font-weight="bold">1. Capturing</text>
+<text x="205" y="172" font-size="13" fill="#2563eb" text-anchor="end">top to bottom</text>
+<text x="205" y="190" font-size="13" fill="#2563eb" text-anchor="end">addEventListener(..., true)</text>
+
+<!-- bubble arrow -->
+<line x1="500" y1="295" x2="500" y2="70" stroke="#16a34a" stroke-width="4" marker-end="url(#arrGreen)"/>
+<text x="515" y="150" font-size="16" fill="#16a34a" text-anchor="start" font-weight="bold">3. Bubbling</text>
+<text x="515" y="172" font-size="13" fill="#16a34a" text-anchor="start">bottom to top</text>
+<text x="515" y="190" font-size="13" fill="#16a34a" text-anchor="start">default (capture = false)</text>
+
+<!-- target phase -->
+<text x="360" y="340" font-size="16" fill="#92400e" text-anchor="middle" font-weight="bold">2. Target phase: listeners on the button itself run</text>
+
+<rect x="60" y="365" width="600" height="60" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="360" y="390" font-size="14" fill="#334155" text-anchor="middle">event.stopPropagation() stops the trip at the current element.</text>
+<text x="360" y="412" font-size="14" fill="#334155" text-anchor="middle">Some events (focus, blur, mouseenter, mouseleave, load) do not bubble.</text>
+</svg>

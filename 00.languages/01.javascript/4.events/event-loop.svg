@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" font-family="Helvetica, Arial, sans-serif">
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect width="760" height="460" fill="#ffffff"/>
+<text x="380" y="30" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">The event loop (browser)</text>
+
+<!-- JS engine: call stack -->
+<rect x="20" y="55" width="220" height="250" rx="12" fill="#e0e7ff" stroke="#6366f1" stroke-width="2"/>
+<text x="130" y="82" font-size="16" fill="#3730a3" text-anchor="middle" font-weight="bold">Call Stack</text>
+<text x="130" y="100" font-size="12" fill="#3730a3" text-anchor="middle">(JS engine, one thread)</text>
+<rect x="45" y="200" width="170" height="36" rx="6" fill="#6366f1"/>
+<text x="130" y="223" font-size="13" fill="#fff" text-anchor="middle">console.log("Start")</text>
+<rect x="45" y="245" width="170" height="36" rx="6" fill="#4338ca"/>
+<text x="130" y="268" font-size="13" fill="#fff" text-anchor="middle">Global Execution Context</text>
+
+<!-- Web APIs -->
+<rect x="500" y="55" width="240" height="250" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="620" y="82" font-size="16" fill="#92400e" text-anchor="middle" font-weight="bold">Web APIs</text>
+<text x="620" y="100" font-size="12" fill="#92400e" text-anchor="middle">(browser, not JavaScript)</text>
+<text x="620" y="135" font-size="14" fill="#92400e" text-anchor="middle">setTimeout timer</text>
+<text x="620" y="160" font-size="14" fill="#92400e" text-anchor="middle">fetch (network)</text>
+<text x="620" y="185" font-size="14" fill="#92400e" text-anchor="middle">DOM events</text>
+<text x="620" y="210" font-size="14" fill="#92400e" text-anchor="middle">console, localStorage...</text>
+
+<line x1="240" y1="130" x2="495" y2="130" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<text x="368" y="120" font-size="13" fill="#334155" text-anchor="middle">register callback</text>
+
+<!-- queues -->
+<rect x="290" y="330" width="450" height="50" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="305" y="352" font-size="15" fill="#166534" text-anchor="start" font-weight="bold">Microtask Queue (high priority)</text>
+<text x="305" y="371" font-size="12" fill="#166534" text-anchor="start">.then / .catch / .finally, await, queueMicrotask, MutationObserver</text>
+
+<rect x="290" y="395" width="450" height="50" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="305" y="417" font-size="15" fill="#991b1b" text-anchor="start" font-weight="bold">Callback (Task / Macrotask) Queue</text>
+<text x="305" y="436" font-size="12" fill="#991b1b" text-anchor="start">setTimeout, setInterval, DOM events, message events</text>
+
+<line x1="740" y1="305" x2="740" y2="325" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<text x="690" y="320" font-size="12" fill="#334155" text-anchor="end">when ready</text>
+
+<!-- event loop -->
+<circle cx="130" cy="385" r="50" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="130" y="381" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold">Event</text>
+<text x="130" y="399" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold">Loop</text>
+<line x1="285" y1="360" x2="182" y2="375" stroke="#16a34a" stroke-width="2" marker-end="url(#arr)"/>
+<text x="235" y="352" font-size="12" fill="#166534" text-anchor="middle">1st: all</text>
+<line x1="285" y1="420" x2="182" y2="398" stroke="#dc2626" stroke-width="2" marker-end="url(#arr)"/>
+<text x="235" y="438" font-size="12" fill="#991b1b" text-anchor="middle">2nd: one</text>
+<line x1="130" y1="335" x2="130" y2="310" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<text x="145" y="325" font-size="12" fill="#334155" text-anchor="start">only when stack is empty</text>
+</svg>

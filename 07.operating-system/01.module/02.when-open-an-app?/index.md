@@ -64,7 +64,7 @@ A process is the **cooking happening right now**:
 - Has a process state
 - Uses CPU time
 
-![Program versus process](./image%20copy.png)
+![Program versus process](./image-copy.png)
 
 ---
 
@@ -89,7 +89,7 @@ The launcher or shell receives the request and asks the OS to start the applicat
 > [!NOTE]
 > Unix-like systems commonly use `fork()` and `exec()` internally. Other systems use different APIs, but the same broad idea applies.
 
-![Click to process: user action and shell](./image%20copy%202.png)
+![Click to process: user action and shell](./image-copy-2.png)
 
 ### 3. The OS Finds the Executable
 
@@ -131,7 +131,7 @@ The process environment may include:
 > [!WARNING]
 > The whole program is not loaded into RAM immediately. Modern systems use **demand paging** and load parts as needed.
 
-![Memory and resource preparation](./image%20copy%203.png)
+![Memory and resource preparation](./image-copy-3.png)
 
 ### 6. The OS Sets Initial Resources
 
@@ -180,7 +180,7 @@ After execution starts, the app requests OS services:
 - Audio
 - Devices
 
-![Complete launch process](./image%20copy%205.png)
+![Complete launch process](./image-copy-5.png)
 
 ---
 
@@ -188,7 +188,7 @@ After execution starts, the app requests OS services:
 
 The OS creates a managed execution environment containing the information needed to run and control the process.
 
-![Internal process structure](./image%20copy%204.png)
+![Internal process structure](./image-copy-4.png)
 
 | Component | Purpose |
 | :-- | :-- |

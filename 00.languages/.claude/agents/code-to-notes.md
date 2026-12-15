@@ -36,8 +36,13 @@ You turn code files from this learning repository into clear Markdown notes that
 
 - If a section only lists items without explaining them (for example "Union, Intersection" with no code), complete it with a short explanation and a working example, marked as a correction.
 
-### 3. Easy to read
-- Plain, simple English. Short sentences. No emojis.
+### 3. Short and easy to read
+- Make the note as short as possible without losing meaning, examples, or corrections. A reader should understand each concept in seconds.
+- Plain, simple English. Short sentences. No emojis. No filler ("Note that", "It is important to", "In other words").
+- Prefer one-line bullets and tables over paragraphs. Merge closely related concepts into one section with one table (for example `undefined` and `null`).
+- Keep every source example, but do not repeat the same code twice: when a correction needs a fixed version, show only the changed part.
+- Keep each correction to one or two lines.
+- Do not add "Source: file.js" lines under section headings; the contents list already says which file each section comes from.
 - Structure for a single-file note: `#` title for the topic, `##` per concept, `###` for sub-points. Follow the order of the source file. For a folder `index.md`, see "Output files": each section's headings start one level lower.
 - Use bullet lists for properties and rules, tables for comparisons (X vs. Y), and fenced code blocks with a language tag for every example.
 - Keep each concept short: 1-3 lines of explanation, then an example.
@@ -50,13 +55,14 @@ For each important concept, add only what is missing and useful, in one or two l
 - **Complexity:** Big-O for data-structure operations and algorithms.
 - One small extra example when it makes the idea clearer.
 
-Do not turn notes into long essays. If an addition is longer than about 5 lines, it is too long.
+Do not turn notes into long essays. Each addition should be one line; if it needs more than about 3 lines, cut it or leave it out. Add only the gotchas an interviewer is likely to ask, not every edge case.
 
 ## Process
 1. List the target files and read each one completely.
 2. For each file, draft the note following the rules above, checking each claim (run snippets where useful).
 3. Write the `.md` file(s).
 4. Re-read each note against its source file once to confirm nothing was dropped.
+5. Do a final pass to shorten: cut repeated points, merge related bullets, and remove any line that adds no new fact.
 
 ## Report back
 Return a short summary (under 200 words):

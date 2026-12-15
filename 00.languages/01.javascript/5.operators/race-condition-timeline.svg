@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    <defs>
+        <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+            <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+        </marker>
+    </defs>
+    <rect width="820" height="460" fill="#ffffff"/>
+
+    <!-- Part 1: the problem -->
+    <text x="20" y="28" font-size="16" font-weight="bold" fill="#222">1) Without a lock: both calls read the same value (lost update)</text>
+    <line x1="120" y1="170" x2="800" y2="170" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <text x="740" y="190" fill="#555">time</text>
+
+    <text x="20" y="75" font-weight="bold" fill="#1f5fa8">call A</text>
+    <text x="20" y="135" font-weight="bold" fill="#b5541c">call B</text>
+
+    <rect x="120" y="55" width="150" height="32" rx="5" fill="#dbe8f7" stroke="#1f5fa8"/>
+    <text x="130" y="76" fill="#1f5fa8">read counter = 0</text>
+    <rect x="290" y="115" width="150" height="32" rx="5" fill="#fbe3d3" stroke="#b5541c"/>
+    <text x="300" y="136" fill="#b5541c">read counter = 0</text>
+    <rect x="460" y="55" width="150" height="32" rx="5" fill="#dbe8f7" stroke="#1f5fa8"/>
+    <text x="470" y="76" fill="#1f5fa8">write counter = 1</text>
+    <rect x="630" y="115" width="150" height="32" rx="5" fill="#fbe3d3" stroke="#b5541c"/>
+    <text x="640" y="136" fill="#b5541c">write counter = 1</text>
+
+    <text x="275" y="100" fill="#777" font-style="italic">await (pause)</text>
+    <text x="120" y="210" fill="#c0392b" font-weight="bold">Result: counter = 1 (expected 2). B overwrote A's update.</text>
+
+    <!-- Part 2: with a mutex -->
+    <text x="20" y="260" font-size="16" font-weight="bold" fill="#222">2) With a mutex: B waits until A calls unlock()</text>
+    <line x1="120" y1="400" x2="800" y2="400" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <text x="740" y="420" fill="#555">time</text>
+
+    <text x="20" y="305" font-weight="bold" fill="#1f5fa8">call A</text>
+    <text x="20" y="365" font-weight="bold" fill="#b5541c">call B</text>
+
+    <rect x="120" y="285" width="260" height="32" rx="5" fill="#dbe8f7" stroke="#1f5fa8"/>
+    <text x="130" y="306" fill="#1f5fa8">lock, read 0, await, write 1, unlock</text>
+
+    <rect x="120" y="345" width="250" height="32" rx="5" fill="#eeeeee" stroke="#999" stroke-dasharray="5,4"/>
+    <text x="130" y="366" fill="#777">waiting in mutex queue</text>
+
+    <rect x="400" y="345" width="260" height="32" rx="5" fill="#fbe3d3" stroke="#b5541c"/>
+    <text x="410" y="366" fill="#b5541c">lock, read 1, await, write 2, unlock</text>
+
+    <path d="M380,317 L400,345" stroke="#555" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+    <text x="395" y="335" fill="#555" font-size="12">hand-off</text>
+
+    <text x="120" y="440" fill="#1e8449" font-weight="bold">Result: lockedCounter = 2. The read-await-write steps never overlap.</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" font-family="Arial, sans-serif" font-size="16">
+  <rect width="720" height="250" fill="#ffffff"/>
+  <text x="130" y="30" fill="#333333">Scope starts</text>
+  <text x="420" y="30" text-anchor="middle" fill="#333333">Declaration line runs</text>
+  <text x="700" y="30" text-anchor="end" fill="#333333">Scope ends</text>
+  <text x="20" y="80" font-weight="bold" fill="#111111">var a = 1</text>
+  <rect x="130" y="50" width="290" height="50" fill="#fff3cd" stroke="#b58900"/>
+  <text x="275" y="80" text-anchor="middle" fill="#111111">a is undefined</text>
+  <rect x="420" y="50" width="280" height="50" fill="#d4edda" stroke="#2e7d32"/>
+  <text x="560" y="80" text-anchor="middle" fill="#111111">a is 1</text>
+  <text x="20" y="150" font-weight="bold" fill="#111111">let b = 2</text>
+  <rect x="130" y="120" width="290" height="50" fill="#f8d7da" stroke="#c62828"/>
+  <text x="275" y="150" text-anchor="middle" fill="#111111">TDZ: access throws ReferenceError</text>
+  <rect x="420" y="120" width="280" height="50" fill="#d4edda" stroke="#2e7d32"/>
+  <text x="560" y="150" text-anchor="middle" fill="#111111">b is 2</text>
+  <line x1="420" y1="40" x2="420" y2="185" stroke="#333333" stroke-width="2" stroke-dasharray="5 4"/>
+  <line x1="130" y1="200" x2="690" y2="200" stroke="#333333" stroke-width="2"/>
+  <path d="M690 194 L702 200 L690 206 Z" fill="#333333"/>
+  <text x="415" y="228" text-anchor="middle" fill="#333333">Time (execution)</text>
+</svg>

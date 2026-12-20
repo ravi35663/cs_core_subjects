@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" font-family="Arial, sans-serif" font-size="16">
+  <rect width="720" height="440" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#333333"/>
+    </marker>
+  </defs>
+  <g stroke="#333333" stroke-width="2" marker-end="url(#arrow)">
+    <line x1="180" y1="64" x2="180" y2="92"/>
+    <line x1="180" y1="138" x2="180" y2="166"/>
+    <line x1="180" y1="212" x2="180" y2="240"/>
+    <line x1="180" y1="286" x2="180" y2="314"/>
+    <line x1="180" y1="360" x2="180" y2="388"/>
+  </g>
+  <g stroke-width="1.5">
+    <rect x="50" y="20" width="260" height="44" fill="#d4edda" stroke="#2e7d32"/>
+    <rect x="50" y="94" width="260" height="44" fill="#fff3cd" stroke="#b58900"/>
+    <rect x="50" y="168" width="260" height="44" fill="#fff3cd" stroke="#b58900"/>
+    <rect x="50" y="242" width="260" height="44" fill="#fff3cd" stroke="#b58900"/>
+    <rect x="50" y="316" width="260" height="44" fill="#eeeeee" stroke="#777777"/>
+  </g>
+  <g text-anchor="middle" fill="#111111">
+    <text x="180" y="48">specialDoctor</text>
+    <text x="180" y="122">SpecialDoctor.prototype</text>
+    <text x="180" y="196">Doctor.prototype</text>
+    <text x="180" y="270">Person.prototype</text>
+    <text x="180" y="344">Object.prototype</text>
+    <text x="180" y="412">null</text>
+  </g>
+  <g fill="#333333">
+    <text x="335" y="48">name, age, gender, specialization, type</text>
+    <text x="335" y="122">getDoctorType()</text>
+    <text x="335" y="196">no methods of its own</text>
+    <text x="335" y="270">getPersonInfo()</text>
+    <text x="335" y="344">toString(), hasOwnProperty(), ...</text>
+    <text x="335" y="412">lookup stops: undefined</text>
+  </g>
+</svg>

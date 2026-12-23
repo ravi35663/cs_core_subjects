@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" font-family="Arial, sans-serif" font-size="14">
+  <rect width="640" height="300" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+  </defs>
+  <!-- Call stack -->
+  <rect x="20" y="40" width="180" height="120" fill="#e8f0fe" stroke="#1a73e8" stroke-width="2" rx="6"/>
+  <text x="110" y="62" text-anchor="middle" font-weight="bold">Call stack (main thread)</text>
+  <text x="110" y="90" text-anchor="middle">console.log("Start")</text>
+  <text x="110" y="112" text-anchor="middle">setTimeout(cb, 2000)</text>
+  <text x="110" y="134" text-anchor="middle">console.log("End")</text>
+  <!-- Web APIs -->
+  <rect x="430" y="40" width="190" height="120" fill="#fef7e0" stroke="#f9ab00" stroke-width="2" rx="6"/>
+  <text x="525" y="62" text-anchor="middle" font-weight="bold">Web APIs / libuv</text>
+  <text x="525" y="95" text-anchor="middle">timer runs 2000 ms</text>
+  <text x="525" y="117" text-anchor="middle">(off the main thread)</text>
+  <!-- Callback queue -->
+  <rect x="430" y="210" width="190" height="60" fill="#e6f4ea" stroke="#188038" stroke-width="2" rx="6"/>
+  <text x="525" y="235" text-anchor="middle" font-weight="bold">Task queue</text>
+  <text x="525" y="256" text-anchor="middle">cb waits here</text>
+  <!-- Event loop -->
+  <rect x="20" y="210" width="180" height="60" fill="#fce8e6" stroke="#d93025" stroke-width="2" rx="6"/>
+  <text x="110" y="235" text-anchor="middle" font-weight="bold">Event loop</text>
+  <text x="110" y="256" text-anchor="middle">push cb when stack empty</text>
+  <!-- arrows -->
+  <line x1="200" y1="100" x2="428" y2="100" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="314" y="92" text-anchor="middle">1. hand off timer</text>
+  <line x1="525" y1="160" x2="525" y2="208" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="535" y="190">2. done</text>
+  <line x1="430" y1="240" x2="202" y2="240" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="314" y="232" text-anchor="middle">3. dequeue</text>
+  <line x1="110" y1="210" x2="110" y2="162" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="120" y="192">4. run cb</text>
+</svg>

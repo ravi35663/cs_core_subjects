@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="352" viewBox="0 0 760 352" font-family="Chalkboard SE, Comic Sans MS, Segoe Print, Comic Neue, cursive">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="760" height="352" fill="#ffffff"/>
+<text x="380" y="38" font-size="24" fill="#0f172a" text-anchor="middle" font-weight="bold">In Linux, R means two things</text>
+<path d="M212.0,49 Q380,46 548.0,49" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+<rect x="20" y="92" width="300" height="150" rx="8" fill="#0f172a" stroke="none" stroke-width="2"/>
+<text x="36" y="118" font-size="14" fill="#e2e8f0" font-family="Menlo, Consolas, monospace">$ ps -o pid,state,comm</text>
+<text x="36" y="140" font-size="14" fill="#e2e8f0" font-family="Menlo, Consolas, monospace">PID  S  COMMAND</text>
+<text x="36" y="162" font-size="14" fill="#e2e8f0" font-family="Menlo, Consolas, monospace">101  R  P1</text>
+<text x="36" y="184" font-size="14" fill="#e2e8f0" font-family="Menlo, Consolas, monospace">102  R  P2</text>
+<text x="36" y="206" font-size="14" fill="#e2e8f0" font-family="Menlo, Consolas, monospace">103  R  P3</text>
+<text x="36" y="228" font-size="14" fill="#e2e8f0" font-family="Menlo, Consolas, monospace">104  R  P4</text>
+<text x="170" y="262" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold">All four show R</text>
+<path class="arr" d="M330,162 L392,132" fill="none" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M381.1,130.9 L392,132 L386.1,141.3" fill="none" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="arr" d="M330,206 L392,222" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M384.4,214.1 L392,222 L381.5,225.2" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="400" y="88" width="340" height="80" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
+<g transform="translate(411 111) scale(1.41667)" fill="none" stroke="#16a34a" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></g>
+<text x="456" y="125.0" font-size="16" fill="#15803d" text-anchor="start" font-weight="bold">Running</text>
+<text x="456" y="143.0" font-size="13" fill="#0f172a" text-anchor="start">on a CPU core now</text>
+<rect x="620" y="108" width="46" height="40" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="1.8"/>
+<text x="643" y="134" font-size="16" fill="#15803d" text-anchor="middle" font-weight="bold">P1</text>
+<rect x="676" y="108" width="46" height="40" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="1.8"/>
+<text x="699" y="134" font-size="16" fill="#15803d" text-anchor="middle" font-weight="bold">P2</text>
+<rect x="400" y="184" width="340" height="80" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<g transform="translate(411 207) scale(1.41667)" fill="none" stroke="#2563eb" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2" /><path d="M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2" /><path d="M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8" /><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" /></g>
+<text x="456" y="221.0" font-size="16" fill="#1d4ed8" text-anchor="start" font-weight="bold">Runnable</text>
+<text x="456" y="239.0" font-size="13" fill="#0f172a" text-anchor="start">waiting for CPU time</text>
+<rect x="620" y="204" width="46" height="40" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="643" y="230" font-size="16" fill="#1d4ed8" text-anchor="middle" font-weight="bold">P3</text>
+<rect x="676" y="204" width="46" height="40" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="699" y="230" font-size="16" fill="#1d4ed8" text-anchor="middle" font-weight="bold">P4</text>
+<rect x="60" y="290" width="640" height="44" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+<text x="380.0" y="318" font-size="17" fill="#b45309" text-anchor="middle" font-weight="bold">R does not always mean it is on the CPU.</text>
+<g transform="translate(75 299) scale(1.08333)" fill="none" stroke="#d97706" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /><path d="M12 9v4" /><path d="M12 17h.01" /></g>
+<g transform="translate(659 299) scale(1.08333)" fill="none" stroke="#d97706" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /><path d="M12 9v4" /><path d="M12 17h.01" /></g>
+</svg>

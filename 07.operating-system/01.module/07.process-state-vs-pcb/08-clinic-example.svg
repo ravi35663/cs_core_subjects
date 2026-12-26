@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="736" viewBox="0 0 820 736" font-family="Chalkboard SE, Comic Sans MS, Segoe Print, Comic Neue, cursive">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="820" height="736" fill="#ffffff"/>
+<text x="410" y="38" font-size="24" fill="#0f172a" text-anchor="middle" font-weight="bold">A day at the clinic</text>
+<path d="M296.0,49 Q410,46 524.0,49" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+<rect x="90" y="64" width="640" height="44" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+<text x="410.0" y="92" font-size="16.6" fill="#b45309" text-anchor="middle" font-weight="bold">Two doctors, many visits. Only two can be seen at once.</text>
+<rect x="20" y="132" width="124" height="94" rx="16" fill="#f8fafc" stroke="#64748b" stroke-width="2.2"/>
+<g transform="translate(68 144) scale(1.16667)" fill="none" stroke="#64748b" stroke-width="1.71" stroke-linecap="round" stroke-linejoin="round"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /><path d="M20 2v4" /><path d="M22 4h-4" /><circle cx="4" cy="20" r="2" /></g>
+<text x="82.0" y="192" font-size="17" fill="#334155" text-anchor="middle" font-weight="bold">Signing in</text>
+<text x="82.0" y="211" font-size="13" fill="#0f172a" text-anchor="middle">= New</text>
+<rect x="222" y="132" width="140" height="94" rx="16" fill="#eff6ff" stroke="#2563eb" stroke-width="2.2"/>
+<g transform="translate(278 144) scale(1.16667)" fill="none" stroke="#2563eb" stroke-width="1.71" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2" /><path d="M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2" /><path d="M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8" /><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" /></g>
+<text x="292.0" y="192" font-size="17" fill="#1d4ed8" text-anchor="middle" font-weight="bold">In the queue</text>
+<text x="292.0" y="211" font-size="13" fill="#0f172a" text-anchor="middle">= Ready</text>
+<rect x="500" y="132" width="140" height="94" rx="16" fill="#f0fdf4" stroke="#16a34a" stroke-width="2.2"/>
+<g transform="translate(556 144) scale(1.16667)" fill="none" stroke="#16a34a" stroke-width="1.71" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></g>
+<text x="570.0" y="192" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">With a doctor</text>
+<text x="570.0" y="211" font-size="13" fill="#0f172a" text-anchor="middle">= Running</text>
+<rect x="690" y="132" width="110" height="94" rx="16" fill="#f8fafc" stroke="#64748b" stroke-width="2.2"/>
+<g transform="translate(731 144) scale(1.16667)" fill="none" stroke="#64748b" stroke-width="1.71" stroke-linecap="round" stroke-linejoin="round"><path d="m15 9-6 6" /><path d="M2.586 16.726A2 2 0 0 1 2 15.312V8.688a2 2 0 0 1 .586-1.414l4.688-4.688A2 2 0 0 1 8.688 2h6.624a2 2 0 0 1 1.414.586l4.688 4.688A2 2 0 0 1 22 8.688v6.624a2 2 0 0 1-.586 1.414l-4.688 4.688a2 2 0 0 1-1.414.586H8.688a2 2 0 0 1-1.414-.586z" /><path d="m9 9 6 6" /></g>
+<text x="745.0" y="192" font-size="17" fill="#334155" text-anchor="middle" font-weight="bold">Visit over</text>
+<text x="745.0" y="211" font-size="13" fill="#0f172a" text-anchor="middle">= Terminated</text>
+<rect x="222" y="326" width="140" height="94" rx="16" fill="#f8fafc" stroke="#64748b" stroke-width="2.2"/>
+<g transform="translate(278 338) scale(1.16667)" fill="none" stroke="#64748b" stroke-width="1.71" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="3" width="5" height="18" rx="1" /><rect x="5" y="3" width="5" height="18" rx="1" /></g>
+<text x="292.0" y="386" font-size="17" fill="#334155" text-anchor="middle" font-weight="bold">On hold</text>
+<text x="292.0" y="405" font-size="13" fill="#0f172a" text-anchor="middle">= Stopped</text>
+<rect x="500" y="326" width="140" height="94" rx="16" fill="#fffbeb" stroke="#d97706" stroke-width="2.2"/>
+<g transform="translate(556 338) scale(1.16667)" fill="none" stroke="#d97706" stroke-width="1.71" stroke-linecap="round" stroke-linejoin="round"><path d="M5 22h14" /><path d="M5 2h14" /><path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22" /><path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2" /></g>
+<text x="570.0" y="386" font-size="17" fill="#b45309" text-anchor="middle" font-weight="bold">At the lab</text>
+<text x="570.0" y="405" font-size="13" fill="#0f172a" text-anchor="middle">= Waiting</text>
+<rect x="664" y="326" width="136" height="94" rx="16" fill="#fef2f2" stroke="#dc2626" stroke-width="2.2"/>
+<g transform="translate(718 338) scale(1.16667)" fill="none" stroke="#dc2626" stroke-width="1.71" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="5" x="2" y="3" rx="1" /><path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8" /><path d="M10 12h4" /></g>
+<text x="732.0" y="386" font-size="17" fill="#b91c1c" text-anchor="middle" font-weight="bold">Unclaimed</text>
+<text x="732.0" y="405" font-size="13" fill="#0f172a" text-anchor="middle">= Zombie</text>
+<path class="arr" d="M150,179 L216,179" fill="none" stroke="#64748b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M206.6,173.3 L216,179 L206.6,184.7" fill="none" stroke="#64748b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="183" y="168" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold">signed in</text>
+<path class="arr" d="M368,160 L494,160" fill="none" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M484.6,154.3 L494,160 L484.6,165.7" fill="none" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="431" y="150" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold">your turn</text>
+<path class="arr" d="M494,190 L368,190" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M377.4,195.7 L368,190 L377.4,184.3" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="431" y="210" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold">time is up</text>
+<path class="arr" d="M646,179 L684,179" fill="none" stroke="#64748b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M674.6,173.3 L684,179 L674.6,184.7" fill="none" stroke="#64748b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="664" y="168" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold">done</text>
+<path class="arr" d="M570,232 L570,320" fill="none" stroke="#d97706" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M575.7,310.6 L570,320 L564.3,310.6" fill="none" stroke="#d97706" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="560" y="282" font-size="13" fill="#0f172a" text-anchor="end" font-weight="bold">needs a test</text>
+<path class="arr" d="M494,350 L352,232" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M355.5,242.4 L352,232 L362.9,233.6" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="410" y="338" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold">result is in</text>
+<path class="arr" d="M250,232 L250,320" fill="none" stroke="#64748b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M255.7,310.6 L250,320 L244.3,310.6" fill="none" stroke="#64748b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="240" y="278" font-size="13" fill="#0f172a" text-anchor="end" font-weight="bold">pause</text>
+<path class="arr" d="M300,320 L300,232" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M294.3,241.4 L300,232 L305.7,241.4" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="310" y="278" font-size="13" fill="#0f172a" text-anchor="start" font-weight="bold">resume</text>
+<path class="arr" d="M745,232 L745,320" fill="none" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M750.7,310.6 L745,320 L739.3,310.6" fill="none" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="735" y="278" font-size="13" fill="#0f172a" text-anchor="end" font-weight="bold">report not</text>
+<text x="735" y="295" font-size="13" fill="#0f172a" text-anchor="end" font-weight="bold">collected</text>
+<rect x="42" y="452" width="330" height="200" rx="10" fill="#ffffff" stroke="#6366f1" stroke-width="1.4"/>
+<rect x="36" y="446" width="330" height="200" rx="10" fill="#eef2ff" stroke="#6366f1" stroke-width="2.2"/>
+<line x1="60" y1="447" x2="60" y2="645" stroke="#6366f1" stroke-width="1" stroke-dasharray="3 4"/>
+<circle cx="48" cy="466.0" r="3.6" fill="#ffffff" stroke="#6366f1" stroke-width="1.6"/>
+<path d="M48,466.0 C34,457.0 23,462.0 27,468.0" fill="none" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/>
+<circle cx="48" cy="506.0" r="3.6" fill="#ffffff" stroke="#6366f1" stroke-width="1.6"/>
+<path d="M48,506.0 C34,497.0 23,502.0 27,508.0" fill="none" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/>
+<circle cx="48" cy="546.0" r="3.6" fill="#ffffff" stroke="#6366f1" stroke-width="1.6"/>
+<path d="M48,546.0 C34,537.0 23,542.0 27,548.0" fill="none" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/>
+<circle cx="48" cy="586.0" r="3.6" fill="#ffffff" stroke="#6366f1" stroke-width="1.6"/>
+<path d="M48,586.0 C34,577.0 23,582.0 27,588.0" fill="none" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/>
+<circle cx="48" cy="626.0" r="3.6" fill="#ffffff" stroke="#6366f1" stroke-width="1.6"/>
+<path d="M48,626.0 C34,617.0 23,622.0 27,628.0" fill="none" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/>
+<g transform="translate(69 459) scale(0.916667)" fill="none" stroke="#6366f1" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /><path d="M12 11h4" /><path d="M12 16h4" /><path d="M8 11h.01" /><path d="M8 16h.01" /></g>
+<text x="98" y="476.0" font-size="16" fill="#4338ca" text-anchor="start" font-weight="bold">Patient file = PCB</text>
+<line x1="68" y1="492" x2="354" y2="492" stroke="#6366f1" stroke-width="1" opacity="0.55"/>
+<g transform="translate(71.5 500.5) scale(0.791667)" fill="none" stroke="#6366f1" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M13 19a4 4 0 0 0-8 0" /><path d="M16 10h2" /><path d="M16 14h2" /><circle cx="9" cy="12" r="3" /><rect x="2" y="5" width="20" height="14" rx="2" /></g>
+<text x="99" y="515.0" font-size="14" fill="#0f172a" text-anchor="start">Token number (PID)</text>
+<line x1="68" y1="528" x2="354" y2="528" stroke="#6366f1" stroke-width="1" opacity="0.55"/>
+<g transform="translate(71.5 536.5) scale(0.791667)" fill="none" stroke="#6366f1" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M11 10.27 7 3.34" /><path d="m11 13.73-4 6.93" /><path d="M12 22v-2" /><path d="M12 2v2" /><path d="M14 12h8" /><path d="m17 20.66-1-1.73" /><path d="m17 3.34-1 1.73" /><path d="M2 12h2" /><path d="m20.66 17-1.73-1" /><path d="m20.66 7-1.73 1" /><path d="m3.34 17 1.73-1" /><path d="m3.34 7 1.73 1" /><circle cx="12" cy="12" r="2" /><circle cx="12" cy="12" r="8" /></g>
+<text x="99" y="551.0" font-size="14" fill="#0f172a" text-anchor="start">Status: at the lab (state)</text>
+<line x1="68" y1="564" x2="354" y2="564" stroke="#6366f1" stroke-width="1" opacity="0.55"/>
+<g transform="translate(71.5 572.5) scale(0.791667)" fill="none" stroke="#6366f1" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5h10" /><path d="M11 12h10" /><path d="M11 19h10" /><path d="M4 4h1v5" /><path d="M4 9h2" /><path d="M6.5 20H3.4c0-1 2.6-1.925 2.6-3.5a1.5 1.5 0 0 0-2.6-1.02" /></g>
+<text x="99" y="587.0" font-size="14" fill="#0f172a" text-anchor="start">Next step (program counter)</text>
+<line x1="68" y1="600" x2="354" y2="600" stroke="#6366f1" stroke-width="1" opacity="0.55"/>
+<g transform="translate(71.5 608.5) scale(0.791667)" fill="none" stroke="#6366f1" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="14" width="4" height="6" rx="2" /><rect x="6" y="4" width="4" height="6" rx="2" /><path d="M6 20h4" /><path d="M14 10h4" /><path d="M6 14h2v6" /><path d="M14 4h2v6" /></g>
+<text x="99" y="623.0" font-size="14" fill="#0f172a" text-anchor="start">Readings so far (registers)</text>
+<rect x="390" y="440" width="410" height="216" rx="12" fill="#ffffff" stroke="#d97706" stroke-width="2"/>
+<text x="611.0" y="470" font-size="19" fill="#b45309" text-anchor="middle" font-weight="bold">Next patient = context switch</text>
+<line x1="451.21000000000004" y1="478" x2="770.79" y2="478" stroke="#d97706" stroke-width="2"/>
+<g transform="translate(416.21 451) scale(1.08333)" fill="none" stroke="#d97706" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /><path d="M8 16H3v5" /></g>
+<circle cx="418" cy="513" r="14" fill="#6366f1"/>
+<text x="418" y="518.5" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+<path d="M439,513 H461 m-7,-5 l7,5 l-7,5" fill="none" stroke="#6366f1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="466" y="490" width="316" height="46" rx="8" fill="#eef2ff" stroke="#6366f1" stroke-width="1.8"/>
+<g transform="translate(477 497) scale(1.33333)" fill="none" stroke="#6366f1" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /><path d="m15 5 4 4" /></g>
+<text x="520" y="510.0" font-size="16" fill="#4338ca" text-anchor="start" font-weight="bold">Write in A's file</text>
+<text x="520" y="528.0" font-size="13" fill="#0f172a" text-anchor="start">save where A stopped</text>
+<circle cx="418" cy="567" r="14" fill="#2563eb"/>
+<text x="418" y="572.5" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+<path d="M439,567 H461 m-7,-5 l7,5 l-7,5" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="466" y="544" width="316" height="46" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<g transform="translate(477 551) scale(1.33333)" fill="none" stroke="#2563eb" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round"><path d="M16 2v3" /><path d="M17 15.5v1.7l1 .625" /><path d="M21 8.936V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.935" /><path d="M3 9h9.873" /><path d="M8 2v3" /><circle cx="17" cy="17" r="5" /></g>
+<text x="520" y="564.0" font-size="16" fill="#1d4ed8" text-anchor="start" font-weight="bold">Call patient B</text>
+<text x="520" y="582.0" font-size="13" fill="#0f172a" text-anchor="start">front desk chooses</text>
+<circle cx="418" cy="621" r="14" fill="#6366f1"/>
+<text x="418" y="626.5" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">3</text>
+<path d="M439,621 H461 m-7,-5 l7,5 l-7,5" fill="none" stroke="#6366f1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="466" y="598" width="316" height="46" rx="8" fill="#eef2ff" stroke="#6366f1" stroke-width="1.8"/>
+<g transform="translate(477 605) scale(1.33333)" fill="none" stroke="#6366f1" stroke-width="1.50" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /><path d="M12 11h4" /><path d="M12 16h4" /><path d="M8 11h.01" /><path d="M8 16h.01" /></g>
+<text x="520" y="618.0" font-size="16" fill="#4338ca" text-anchor="start" font-weight="bold">Read B's file</text>
+<text x="520" y="636.0" font-size="13" fill="#0f172a" text-anchor="start">carry on from there</text>
+<rect x="20" y="674" width="780" height="44" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+<text x="410.0" y="702" font-size="17" fill="#b45309" text-anchor="middle" font-weight="bold">Doctors switch patients. The file remembers each one.</text>
+<g transform="translate(35 683) scale(1.08333)" fill="none" stroke="#d97706" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></g>
+<g transform="translate(759 683) scale(1.08333)" fill="none" stroke="#d97706" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></g>
+</svg>

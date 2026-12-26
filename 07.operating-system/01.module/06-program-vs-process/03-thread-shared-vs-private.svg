@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="450" viewBox="0 0 720 450" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="720" height="450" fill="#ffffff"/>
+<text x="360" y="32" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">What threads share and what each one owns</text>
+<rect x="20" y="50" width="680" height="355" rx="10" fill="#e0e7ff" stroke="#6366f1" stroke-width="2.5"/>
+<text x="360.0" y="75" font-size="15" fill="#3730a3" text-anchor="middle" font-weight="bold">One process</text>
+<rect x="40" y="90" width="640" height="105" rx="10" fill="#ffffff" stroke="#3b82f6" stroke-width="2"/>
+<text x="360" y="113" font-size="14" fill="#1d4ed8" text-anchor="middle" font-weight="bold">Shared by all threads</text>
+<rect x="60" y="130" width="144" height="46" rx="6" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="132.0" y="157.9" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">Code</text>
+<rect x="212" y="130" width="144" height="46" rx="6" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="284.0" y="157.9" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">Global variables</text>
+<rect x="364" y="130" width="144" height="46" rx="6" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="436.0" y="157.9" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">Heap</text>
+<rect x="516" y="130" width="144" height="46" rx="6" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="588.0" y="157.9" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">Open files</text>
+<line x1="140" y1="237" x2="140" y2="199" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="40" y="240" width="200" height="150" rx="10" fill="#ffffff" stroke="#22c55e" stroke-width="2"/>
+<text x="140" y="263" font-size="14" fill="#166534" text-anchor="middle" font-weight="bold">Thread 1 (private)</text>
+<rect x="52" y="277" width="86" height="42" rx="6" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="95.0" y="302.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Stack</text>
+<rect x="142" y="277" width="86" height="42" rx="6" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="185.0" y="302.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">PC</text>
+<rect x="52" y="329" width="86" height="42" rx="6" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="95.0" y="354.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Registers</text>
+<rect x="142" y="329" width="86" height="42" rx="6" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="185.0" y="354.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">TID</text>
+<line x1="360" y1="237" x2="360" y2="199" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="260" y="240" width="200" height="150" rx="10" fill="#ffffff" stroke="#22c55e" stroke-width="2"/>
+<text x="360" y="263" font-size="14" fill="#166534" text-anchor="middle" font-weight="bold">Thread 2 (private)</text>
+<rect x="272" y="277" width="86" height="42" rx="6" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="315.0" y="302.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Stack</text>
+<rect x="362" y="277" width="86" height="42" rx="6" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="405.0" y="302.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">PC</text>
+<rect x="272" y="329" width="86" height="42" rx="6" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="315.0" y="354.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Registers</text>
+<rect x="362" y="329" width="86" height="42" rx="6" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="405.0" y="354.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">TID</text>
+<line x1="580" y1="237" x2="580" y2="199" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="480" y="240" width="200" height="150" rx="10" fill="#ffffff" stroke="#22c55e" stroke-width="2"/>
+<text x="580" y="263" font-size="14" fill="#166534" text-anchor="middle" font-weight="bold">Thread 3 (private)</text>
+<rect x="492" y="277" width="86" height="42" rx="6" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="535.0" y="302.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Stack</text>
+<rect x="582" y="277" width="86" height="42" rx="6" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="625.0" y="302.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">PC</text>
+<rect x="492" y="329" width="86" height="42" rx="6" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="535.0" y="354.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Registers</text>
+<rect x="582" y="329" width="86" height="42" rx="6" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="625.0" y="354.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">TID</text>
+<text x="360" y="430" font-size="13" fill="#475569" text-anchor="middle">PC = program counter, TID = thread ID</text>
+</svg>

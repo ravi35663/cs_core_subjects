@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="504" viewBox="0 0 820 504" font-family="Chalkboard SE, Comic Sans MS, Segoe Print, Comic Neue, cursive">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="820" height="504" fill="#ffffff"/>
+<text x="410" y="38" font-size="24" fill="#0f172a" text-anchor="middle" font-weight="bold">Context switch: from A to B</text>
+<path d="M248.0,49 Q410,46 572.0,49" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(23 110) scale(1.25)" fill="none" stroke="#64748b" stroke-width="1.60" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v2" /><path d="M12 2v2" /><path d="M17 20v2" /><path d="M17 2v2" /><path d="M2 12h2" /><path d="M2 17h2" /><path d="M2 7h2" /><path d="M20 12h2" /><path d="M20 17h2" /><path d="M20 7h2" /><path d="M7 20v2" /><path d="M7 2v2" /><rect x="4" y="4" width="16" height="16" rx="2" /><rect x="8" y="8" width="8" height="8" rx="1" /></g>
+<text x="38" y="156" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="bold">CPU</text>
+<rect x="70" y="92" width="220" height="76" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="2.2"/>
+<circle cx="96" cy="130" r="14" fill="#16a34a"/>
+<text x="96" y="135.5" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+<g transform="translate(118 116) scale(1.16667)" fill="none" stroke="#16a34a" stroke-width="1.71" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></g>
+<text x="154" y="126" font-size="16" fill="#15803d" text-anchor="start" font-weight="bold">Process A</text>
+<text x="154" y="146" font-size="13" fill="#0f172a" text-anchor="start">is running</text>
+<rect x="306" y="92" width="228" height="76" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2.2"/>
+<circle cx="332" cy="130" r="14" fill="#d97706"/>
+<text x="332" y="135.5" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+<g transform="translate(354 116) scale(1.16667)" fill="none" stroke="#d97706" stroke-width="1.71" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><path d="M12 6v6l4 2" /></g>
+<text x="390" y="126" font-size="16" fill="#b45309" text-anchor="start" font-weight="bold">Timer interrupt</text>
+<text x="390" y="146" font-size="13" fill="#0f172a" text-anchor="start">or a blocking event</text>
+<rect x="550" y="92" width="250" height="76" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="2.2"/>
+<circle cx="576" cy="130" r="14" fill="#16a34a"/>
+<text x="576" y="135.5" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">6</text>
+<g transform="translate(598 116) scale(1.16667)" fill="none" stroke="#16a34a" stroke-width="1.71" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></g>
+<text x="634" y="126" font-size="16" fill="#15803d" text-anchor="start" font-weight="bold">Process B</text>
+<text x="634" y="146" font-size="13" fill="#0f172a" text-anchor="start">continues where it was</text>
+<rect x="76" y="274" width="220" height="148" rx="10" fill="#ffffff" stroke="#6366f1" stroke-width="1.4"/>
+<rect x="70" y="268" width="220" height="148" rx="10" fill="#eef2ff" stroke="#6366f1" stroke-width="2.2"/>
+<line x1="94" y1="269" x2="94" y2="415" stroke="#6366f1" stroke-width="1" stroke-dasharray="3 4"/>
+<circle cx="82" cy="286.5" r="3.6" fill="#ffffff" stroke="#6366f1" stroke-width="1.6"/>
+<path d="M82,286.5 C68,277.5 57,282.5 61,288.5" fill="none" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/>
+<circle cx="82" cy="323.5" r="3.6" fill="#ffffff" stroke="#6366f1" stroke-width="1.6"/>
+<path d="M82,323.5 C68,314.5 57,319.5 61,325.5" fill="none" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/>
+<circle cx="82" cy="360.5" r="3.6" fill="#ffffff" stroke="#6366f1" stroke-width="1.6"/>
+<path d="M82,360.5 C68,351.5 57,356.5 61,362.5" fill="none" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/>
+<circle cx="82" cy="397.5" r="3.6" fill="#ffffff" stroke="#6366f1" stroke-width="1.6"/>
+<path d="M82,397.5 C68,388.5 57,393.5 61,399.5" fill="none" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/>
+<g transform="translate(103 279) scale(0.916667)" fill="none" stroke="#6366f1" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /><path d="M12 11h4" /><path d="M12 16h4" /><path d="M8 11h.01" /><path d="M8 16h.01" /></g>
+<text x="132" y="296.0" font-size="16" fill="#4338ca" text-anchor="start" font-weight="bold">PCB (A)</text>
+<line x1="102" y1="310" x2="278" y2="310" stroke="#6366f1" stroke-width="1" opacity="0.55"/>
+<g transform="translate(105.5 316.5) scale(0.791667)" fill="none" stroke="#6366f1" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5h10" /><path d="M11 12h10" /><path d="M11 19h10" /><path d="M4 4h1v5" /><path d="M4 9h2" /><path d="M6.5 20H3.4c0-1 2.6-1.925 2.6-3.5a1.5 1.5 0 0 0-2.6-1.02" /></g>
+<text x="133" y="331.0" font-size="14" fill="#0f172a" text-anchor="start">Program counter</text>
+<line x1="102" y1="342" x2="278" y2="342" stroke="#6366f1" stroke-width="1" opacity="0.55"/>
+<g transform="translate(105.5 348.5) scale(0.791667)" fill="none" stroke="#6366f1" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="14" width="4" height="6" rx="2" /><rect x="6" y="4" width="4" height="6" rx="2" /><path d="M6 20h4" /><path d="M14 10h4" /><path d="M6 14h2v6" /><path d="M14 4h2v6" /></g>
+<text x="133" y="363.0" font-size="14" fill="#0f172a" text-anchor="start">Registers</text>
+<line x1="102" y1="374" x2="278" y2="374" stroke="#6366f1" stroke-width="1" opacity="0.55"/>
+<g transform="translate(105.5 380.5) scale(0.791667)" fill="none" stroke="#6366f1" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" /><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" /><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></g>
+<text x="133" y="395.0" font-size="14" fill="#0f172a" text-anchor="start">Stack pointer</text>
+<rect x="571" y="274" width="220" height="148" rx="10" fill="#ffffff" stroke="#6366f1" stroke-width="1.4"/>
+<rect x="565" y="268" width="220" height="148" rx="10" fill="#eef2ff" stroke="#6366f1" stroke-width="2.2"/>
+<line x1="589" y1="269" x2="589" y2="415" stroke="#6366f1" stroke-width="1" stroke-dasharray="3 4"/>
+<circle cx="577" cy="286.5" r="3.6" fill="#ffffff" stroke="#6366f1" stroke-width="1.6"/>
+<path d="M577,286.5 C563,277.5 552,282.5 556,288.5" fill="none" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/>
+<circle cx="577" cy="323.5" r="3.6" fill="#ffffff" stroke="#6366f1" stroke-width="1.6"/>
+<path d="M577,323.5 C563,314.5 552,319.5 556,325.5" fill="none" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/>
+<circle cx="577" cy="360.5" r="3.6" fill="#ffffff" stroke="#6366f1" stroke-width="1.6"/>
+<path d="M577,360.5 C563,351.5 552,356.5 556,362.5" fill="none" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/>
+<circle cx="577" cy="397.5" r="3.6" fill="#ffffff" stroke="#6366f1" stroke-width="1.6"/>
+<path d="M577,397.5 C563,388.5 552,393.5 556,399.5" fill="none" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/>
+<g transform="translate(598 279) scale(0.916667)" fill="none" stroke="#6366f1" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /><path d="M12 11h4" /><path d="M12 16h4" /><path d="M8 11h.01" /><path d="M8 16h.01" /></g>
+<text x="627" y="296.0" font-size="16" fill="#4338ca" text-anchor="start" font-weight="bold">PCB (B)</text>
+<line x1="597" y1="310" x2="773" y2="310" stroke="#6366f1" stroke-width="1" opacity="0.55"/>
+<g transform="translate(600.5 316.5) scale(0.791667)" fill="none" stroke="#6366f1" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5h10" /><path d="M11 12h10" /><path d="M11 19h10" /><path d="M4 4h1v5" /><path d="M4 9h2" /><path d="M6.5 20H3.4c0-1 2.6-1.925 2.6-3.5a1.5 1.5 0 0 0-2.6-1.02" /></g>
+<text x="628" y="331.0" font-size="14" fill="#0f172a" text-anchor="start">Program counter</text>
+<line x1="597" y1="342" x2="773" y2="342" stroke="#6366f1" stroke-width="1" opacity="0.55"/>
+<g transform="translate(600.5 348.5) scale(0.791667)" fill="none" stroke="#6366f1" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="14" width="4" height="6" rx="2" /><rect x="6" y="4" width="4" height="6" rx="2" /><path d="M6 20h4" /><path d="M14 10h4" /><path d="M6 14h2v6" /><path d="M14 4h2v6" /></g>
+<text x="628" y="363.0" font-size="14" fill="#0f172a" text-anchor="start">Registers</text>
+<line x1="597" y1="374" x2="773" y2="374" stroke="#6366f1" stroke-width="1" opacity="0.55"/>
+<g transform="translate(600.5 380.5) scale(0.791667)" fill="none" stroke="#6366f1" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" /><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" /><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></g>
+<text x="628" y="395.0" font-size="14" fill="#0f172a" text-anchor="start">Stack pointer</text>
+<path class="arr" d="M180,174 L180,262" fill="none" stroke="#6366f1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M185.7,252.6 L180,262 L174.3,252.6" fill="none" stroke="#6366f1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="156" cy="217" r="14" fill="#6366f1"/>
+<text x="156" y="222.5" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">3</text>
+<text x="194" y="214" font-size="14" fill="#0f172a" text-anchor="start" font-weight="bold">Save A's</text>
+<text x="194" y="231" font-size="14" fill="#0f172a" text-anchor="start" font-weight="bold">CPU state</text>
+<rect x="330" y="288" width="180" height="94" rx="16" fill="#eff6ff" stroke="#2563eb" stroke-width="2.2"/>
+<g transform="translate(406 300) scale(1.16667)" fill="none" stroke="#2563eb" stroke-width="1.71" stroke-linecap="round" stroke-linejoin="round"><path d="M16 2v3" /><path d="M17 15.5v1.7l1 .625" /><path d="M21 8.936V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.935" /><path d="M3 9h9.873" /><path d="M8 2v3" /><circle cx="17" cy="17" r="5" /></g>
+<text x="420.0" y="348" font-size="17" fill="#1d4ed8" text-anchor="middle" font-weight="bold">Scheduler</text>
+<text x="420" y="368" font-size="13" fill="#0f172a" text-anchor="middle">picks Process B</text>
+<circle cx="420" cy="268" r="14" fill="#2563eb"/>
+<text x="420" y="273.5" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">4</text>
+<path class="arr" d="M302,335 L324,335" fill="none" stroke="#64748b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M314.6,329.3 L324,335 L314.6,340.7" fill="none" stroke="#64748b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="arr" d="M516,335 L548,335" fill="none" stroke="#64748b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M538.6,329.3 L548,335 L538.6,340.7" fill="none" stroke="#64748b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="arr" d="M675,262 L675,174" fill="none" stroke="#6366f1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M669.3,183.4 L675,174 L680.7,183.4" fill="none" stroke="#6366f1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="651" cy="217" r="14" fill="#6366f1"/>
+<text x="651" y="222.5" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">5</text>
+<text x="689" y="214" font-size="14" fill="#0f172a" text-anchor="start" font-weight="bold">Restore B's</text>
+<text x="689" y="231" font-size="14" fill="#0f172a" text-anchor="start" font-weight="bold">CPU state</text>
+<rect x="20" y="442" width="780" height="44" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+<text x="410.0" y="470" font-size="17" fill="#b45309" text-anchor="middle" font-weight="bold">Save A. Choose B. Restore B.</text>
+<g transform="translate(35 451) scale(1.08333)" fill="none" stroke="#d97706" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></g>
+<g transform="translate(759 451) scale(1.08333)" fill="none" stroke="#d97706" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></g>
+</svg>

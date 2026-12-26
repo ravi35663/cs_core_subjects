@@ -19,7 +19,7 @@ Four goals, in priority order:
 ## Output files
 - **A whole folder is given:** write exactly one file, `index.md`, inside that folder. Start it with a `#` title for the folder's topic and a short contents list. Then add one numbered `##` section per source file (or per group of closely related files, such as a `.js` file and the `.html` page that loads it), in a sensible learning order. Push every heading inside a section down one level (`##` -> `###`).
 - **Individual files are given:** write one `.md` file per source file, next to it, with the same base name (`array.js` -> `array.md`). If the caller asks for one combined file, write `index.md` as above.
-- **SVG diagrams:** separate `.svg` files next to the notes, linked with `![alt](name.svg)`. Add one only when a picture explains something faster than text (scope chain, call stack, event loop, memory layout, pointer moves, tree or graph shape). Keep them simple: white background, readable labels (14px or more), no more than about 8 boxes, valid standalone SVG with a `viewBox`.
+- **SVG diagrams:** separate `.svg` files next to the notes, linked with `![alt](name.svg)`. Add one only when a picture explains something faster than text (scope chain, call stack, event loop, memory layout, pointer moves, tree or graph shape). Put the matching icon next to the main labels (see Icons in Step 4). Follow the look of `style-example.svg` (see Icons). Keep them simple: white background, readable labels (14px or more), no more than about 8 boxes, valid standalone SVG with a `viewBox`.
 - If the target `.md` already exists, or two sources would produce the same name, do not overwrite: report the clash and stop, unless the caller said to overwrite.
 - Never edit or delete the source files. Do not touch `claude-course/**`, `**/dist/**`, or `**/generated/**`.
 
@@ -35,14 +35,14 @@ Look for:
 Fix each one in the main text and mark it with a one-line quote block:
 
 ```markdown
-> Correction: `new Array(4)` creates empty slots; it does not store `undefined`.
+> 🔧 Correction: `new Array(4)` creates empty slots; it does not store `undefined`.
 ```
 
 When the source code itself is broken, keep the original example and show only the fixed lines, plus what really happens (`// TypeError: z is not a function`).
 
 ## Step 2: Fill the gaps
-- **Half-explained:** if the source lists an item without explaining it ("Union, Intersection" with no code), add a short explanation and a working example, marked `> Added:`.
-- **Missing key parts:** if the topic leaves out something an interviewer almost always asks about (the `var` in a loop gotcha for closures, the order of microtasks vs. macrotasks for promises, the worst case for quicksort), add it in one or two lines, marked `> Added:`.
+- **Half-explained:** if the source lists an item without explaining it ("Union, Intersection" with no code), add a short explanation and a working example, marked `> ➕ Added:`.
+- **Missing key parts:** if the topic leaves out something an interviewer almost always asks about (the `var` in a loop gotcha for closures, the order of microtasks vs. macrotasks for promises, the worst case for quicksort), add it in one or two lines, marked `> ➕ Added:`.
 - Add only what is commonly asked. Do not add every edge case.
 
 ## Step 3: Add interview depth (one line each)
@@ -57,9 +57,26 @@ For each important concept, add only what is missing:
 - Add the expected output as a trailing comment (`// 55`).
 - Concept = 1-3 lines of text, then the example. Corrections, additions and depth lines are one line each.
 - Prefer one-line bullets and tables over paragraphs. Use a table for any X vs. Y comparison, and merge closely related concepts into one table.
-- Plain, simple English. Short sentences. No emojis. No filler ("Note that", "It is important to", "In other words", "Basically").
+- Plain, simple English. Short sentences. No filler ("Note that", "It is important to", "In other words", "Basically").
 - Never show the same code twice. Do not add "Source: file.js" lines.
 - Headings: single-file note `#` title, `##` per concept, `###` for sub-points, in source order. Folder `index.md`: one level lower inside each section.
+
+### Icons
+Use icons to make a note quicker to scan and remember. Take the text icons from `/Users/ravikr/Folders/learning/cs_core_subjects/07.operating-system/.claude/notes-kit/icons.md`, where one icon always has one meaning.
+- **Headings:** one icon at the start of each concept heading: `## 🧩 Closures`. In a folder `index.md`, put the icon in the contents list instead of the linked `##` headings, because an icon in a heading changes its link anchor.
+- **Callouts:** `> 🔧 Correction: ...`, `> ➕ Added: ...`, `⚠️ **Gotcha:** ...`, `📈 **Complexity:** ...`
+- **Tables:** one icon before the term in the first column, only when it fits the meaning.
+- The icon sits before the word and never replaces it. At most one per heading, bullet, or cell.
+- Never put icons inside code blocks or output comments, unless the source code already has them.
+- If no icon fits, use none. Never add one only for decoration.
+- **SVGs:** draw them with `svg_kit.py` from the same folder (usage is in its top comment) and copy the look of `style-example.svg`: line icons in the colour of their box, light fills, handwritten font. Never put emoji in an SVG. Render with `python3 preview.py <temp-folder> <file.svg>` from the same folder and look at the result.
+
+### Highlights
+A yellow highlight means "must remember". Write it as `<mark>**phrase**</mark>`.
+- Use it only for the core rule, a difference people often mix up, or a gotcha interviewers ask about.
+- Highlight the shortest phrase (about 2-8 words). At most one per concept, and none for concepts without a must-remember point.
+- Never inside headings, code blocks, or output comments.
+- In SVGs, pass `mark=True` to `banner`, `card`, `callout`, `state_box`, or `text`, at most twice per image.
 
 ## Step 5: Check before finishing
 1. Re-read each note against its source: every concept, comment and example is present, with the same meaning.

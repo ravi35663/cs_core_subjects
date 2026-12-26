@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="720" height="340" fill="#ffffff"/>
+<text x="360" y="32" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">A program is only a stored file</text>
+<rect x="20" y="55" width="330" height="265" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.5"/>
+<text x="185.0" y="80" font-size="15" fill="#334155" text-anchor="middle" font-weight="bold">Inside the file (on disk)</text>
+<rect x="45" y="95" width="280" height="40" rx="6" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="185.0" y="119.9" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">Executable instructions</text>
+<rect x="45" y="148" width="280" height="40" rx="6" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="185.0" y="172.9" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">Data and bytes</text>
+<rect x="45" y="201" width="280" height="40" rx="6" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="185.0" y="225.9" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">Static data</text>
+<rect x="45" y="254" width="280" height="40" rx="6" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="185.0" y="278.9" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">Executable metadata</text>
+<rect x="370" y="55" width="330" height="265" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.5"/>
+<text x="535.0" y="80" font-size="15" fill="#334155" text-anchor="middle" font-weight="bold">Missing until the OS starts it</text>
+<rect x="395" y="95" width="280" height="40" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="450" y="120" font-size="14" fill="#334155" text-anchor="start" font-weight="bold">Runtime memory</text>
+<line x1="413" y1="108" x2="427" y2="122" stroke="#ef4444" stroke-width="4"/>
+<line x1="413" y1="122" x2="427" y2="108" stroke="#ef4444" stroke-width="4"/>
+<rect x="395" y="148" width="280" height="40" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="450" y="173" font-size="14" fill="#334155" text-anchor="start" font-weight="bold">Execution path (thread)</text>
+<line x1="413" y1="161" x2="427" y2="175" stroke="#ef4444" stroke-width="4"/>
+<line x1="413" y1="175" x2="427" y2="161" stroke="#ef4444" stroke-width="4"/>
+<rect x="395" y="201" width="280" height="40" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="450" y="226" font-size="14" fill="#334155" text-anchor="start" font-weight="bold">CPU time</text>
+<line x1="413" y1="214" x2="427" y2="228" stroke="#ef4444" stroke-width="4"/>
+<line x1="413" y1="228" x2="427" y2="214" stroke="#ef4444" stroke-width="4"/>
+<text x="535" y="280" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="bold">So it cannot run by itself</text>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="458" viewBox="0 0 820 458" font-family="Chalkboard SE, Comic Sans MS, Segoe Print, Comic Neue, cursive">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="820" height="458" fill="#ffffff"/>
+<text x="410" y="38" font-size="24" fill="#0f172a" text-anchor="middle" font-weight="bold">Zombie vs. stopped</text>
+<path d="M302.0,49 Q410,46 518.0,49" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+<rect x="20" y="72" width="382" height="270" rx="12" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text x="227.0" y="102" font-size="19" fill="#b91c1c" text-anchor="middle" font-weight="bold">Zombie (Z)</text>
+<line x1="171.9" y1="110" x2="282.1" y2="110" stroke="#dc2626" stroke-width="2"/>
+<g transform="translate(136.9 83) scale(1.08333)" fill="none" stroke="#dc2626" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="5" x="2" y="3" rx="1" /><path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8" /><path d="M10 12h4" /></g>
+<text x="211.0" y="132" font-size="14" fill="#0f172a" text-anchor="middle">Dead, but not reaped</text>
+<rect x="418" y="72" width="382" height="270" rx="12" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+<text x="625.0" y="102" font-size="19" fill="#334155" text-anchor="middle" font-weight="bold">Stopped (T or t)</text>
+<line x1="536.84" y1="110" x2="713.16" y2="110" stroke="#64748b" stroke-width="2"/>
+<g transform="translate(501.84 83) scale(1.08333)" fill="none" stroke="#64748b" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="3" width="5" height="18" rx="1" /><rect x="5" y="3" width="5" height="18" rx="1" /></g>
+<text x="609.0" y="132" font-size="14" fill="#0f172a" text-anchor="middle">Paused, but still alive</text>
+<circle cx="46" cy="171" r="14" fill="#64748b"/>
+<text x="46" y="176.5" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+<path d="M67,171 H89 m-7,-5 l7,5 l-7,5" fill="none" stroke="#64748b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="94" y="146" width="290" height="50" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.8"/>
+<g transform="translate(105 154) scale(1.41667)" fill="none" stroke="#64748b" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round"><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5" /><path d="M15 12h.01" /><path d="M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1" /><path d="M9 12h.01" /></g>
+<text x="150" y="168.0" font-size="16" fill="#334155" text-anchor="start" font-weight="bold">Child finishes</text>
+<text x="150" y="186.0" font-size="13" fill="#0f172a" text-anchor="start">it uses no CPU now</text>
+<circle cx="46" cy="233" r="14" fill="#dc2626"/>
+<text x="46" y="238.5" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+<path d="M67,233 H89 m-7,-5 l7,5 l-7,5" fill="none" stroke="#dc2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="94" y="208" width="290" height="50" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
+<g transform="translate(105 216) scale(1.41667)" fill="none" stroke="#dc2626" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="5" x="2" y="3" rx="1" /><path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8" /><path d="M10 12h4" /></g>
+<text x="150" y="230.0" font-size="16" fill="#b91c1c" text-anchor="start" font-weight="bold">Zombie</text>
+<text x="150" y="248.0" font-size="13" fill="#0f172a" text-anchor="start">PID and exit status stay</text>
+<circle cx="46" cy="295" r="14" fill="#16a34a"/>
+<text x="46" y="300.5" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">3</text>
+<path d="M67,295 H89 m-7,-5 l7,5 l-7,5" fill="none" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="94" y="270" width="290" height="50" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
+<g transform="translate(105 278) scale(1.41667)" fill="none" stroke="#16a34a" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round"><path d="m16 22-1-4" /><path d="M19 14a1 1 0 0 0 1-1v-1a2 2 0 0 0-2-2h-3a1 1 0 0 1-1-1V4a2 2 0 0 0-4 0v5a1 1 0 0 1-1 1H6a2 2 0 0 0-2 2v1a1 1 0 0 0 1 1" /><path d="M19 14H5l-1.973 6.767A1 1 0 0 0 4 22h16a1 1 0 0 0 .973-1.233z" /><path d="m8 22 1-4" /></g>
+<text x="150" y="292.0" font-size="16" fill="#15803d" text-anchor="start" font-weight="bold">Parent reaps it</text>
+<text x="150" y="310.0" font-size="13" fill="#0f172a" text-anchor="start">collects the exit status</text>
+<circle cx="444" cy="171" r="14" fill="#64748b"/>
+<text x="444" y="176.5" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+<path d="M465,171 H487 m-7,-5 l7,5 l-7,5" fill="none" stroke="#64748b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="492" y="146" width="290" height="50" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.8"/>
+<g transform="translate(503 154) scale(1.41667)" fill="none" stroke="#64748b" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round"><path d="M10.268 21a2 2 0 0 0 3.464 0" /><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" /></g>
+<text x="548" y="168.0" font-size="16" fill="#334155" text-anchor="start" font-weight="bold">Told to pause</text>
+<text x="548" y="186.0" font-size="13" fill="#0f172a" text-anchor="start">Ctrl+Z, SIGSTOP, debugger</text>
+<circle cx="444" cy="233" r="14" fill="#64748b"/>
+<text x="444" y="238.5" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+<path d="M465,233 H487 m-7,-5 l7,5 l-7,5" fill="none" stroke="#64748b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="492" y="208" width="290" height="50" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.8"/>
+<g transform="translate(503 216) scale(1.41667)" fill="none" stroke="#64748b" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="3" width="5" height="18" rx="1" /><rect x="5" y="3" width="5" height="18" rx="1" /></g>
+<text x="548" y="230.0" font-size="16" fill="#334155" text-anchor="start" font-weight="bold">Stopped</text>
+<text x="548" y="248.0" font-size="13" fill="#0f172a" text-anchor="start">keeps its memory and place</text>
+<circle cx="444" cy="295" r="14" fill="#2563eb"/>
+<text x="444" y="300.5" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">3</text>
+<path d="M465,295 H487 m-7,-5 l7,5 l-7,5" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="492" y="270" width="290" height="50" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<g transform="translate(503 278) scale(1.41667)" fill="none" stroke="#2563eb" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2" /><path d="M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2" /><path d="M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8" /><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" /></g>
+<text x="548" y="292.0" font-size="16" fill="#1d4ed8" text-anchor="start" font-weight="bold">SIGCONT arrives</text>
+<text x="548" y="310.0" font-size="13" fill="#0f172a" text-anchor="start">it can run again</text>
+<rect x="20" y="358" width="382" height="80" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<g transform="translate(35 379) scale(1.58333)" fill="none" stroke="#dc2626" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><path d="m15 9-6 6" /><path d="m9 9 6 6" /></g>
+<text x="86" y="383" font-size="16" fill="#b91c1c" text-anchor="start" font-weight="bold">Can it run again?</text>
+<text x="86" y="405" font-size="14" fill="#0f172a" text-anchor="start">No. It is already dead, so killing</text>
+<text x="86" y="425" font-size="14" fill="#0f172a" text-anchor="start">it does nothing.</text>
+<rect x="418" y="358" width="382" height="80" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+<g transform="translate(433 379) scale(1.58333)" fill="none" stroke="#16a34a" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><path d="m16 9-5.5 5.5L8 12" /></g>
+<text x="484" y="383" font-size="16" fill="#15803d" text-anchor="start" font-weight="bold">Can it run again?</text>
+<text x="484" y="405" font-size="14" fill="#0f172a" text-anchor="start">Yes. It continues from where</text>
+<text x="484" y="425" font-size="14" fill="#0f172a" text-anchor="start">it was paused.</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="355" viewBox="0 0 760 355" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="760" height="355" fill="#ffffff"/>
+<text x="380" y="32" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">Processes isolate better, threads share faster</text>
+<rect x="20" y="55" width="350" height="280" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.5"/>
+<text x="195.0" y="80" font-size="15" fill="#334155" text-anchor="middle" font-weight="bold">Separate processes</text>
+<rect x="36" y="110" width="58" height="80" rx="8" fill="#dcfce7" stroke="#22c55e" stroke-width="2.5"/>
+<text x="65" y="135" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold">P1</text>
+<text x="65" y="170" font-size="13" fill="#166534" text-anchor="middle" font-weight="bold">OK</text>
+<rect x="101" y="110" width="58" height="80" rx="8" fill="#fee2e2" stroke="#ef4444" stroke-width="2.5"/>
+<text x="130" y="135" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold">P2</text>
+<line x1="122" y1="156" x2="138" y2="172" stroke="#ef4444" stroke-width="4"/>
+<line x1="122" y1="172" x2="138" y2="156" stroke="#ef4444" stroke-width="4"/>
+<rect x="166" y="110" width="58" height="80" rx="8" fill="#dcfce7" stroke="#22c55e" stroke-width="2.5"/>
+<text x="195" y="135" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold">P3</text>
+<text x="195" y="170" font-size="13" fill="#166534" text-anchor="middle" font-weight="bold">OK</text>
+<rect x="231" y="110" width="58" height="80" rx="8" fill="#dcfce7" stroke="#22c55e" stroke-width="2.5"/>
+<text x="260" y="135" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold">P4</text>
+<text x="260" y="170" font-size="13" fill="#166534" text-anchor="middle" font-weight="bold">OK</text>
+<rect x="296" y="110" width="58" height="80" rx="8" fill="#dcfce7" stroke="#22c55e" stroke-width="2.5"/>
+<text x="325" y="135" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="bold">P5</text>
+<text x="325" y="170" font-size="13" fill="#166534" text-anchor="middle" font-weight="bold">OK</text>
+<text x="195" y="222" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="bold">One terminal crashes, four keep running</text>
+<rect x="50" y="255" width="90" height="44" rx="6" fill="#6366f1" stroke="none" stroke-width="2"/>
+<text x="95.0" y="281.9" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">Process A</text>
+<rect x="250" y="255" width="90" height="44" rx="6" fill="#6366f1" stroke="none" stroke-width="2"/>
+<text x="295.0" y="281.9" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">Process B</text>
+<line x1="195" y1="277" x2="248" y2="277" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<line x1="195" y1="277" x2="142" y2="277" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="195" y="265" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold">IPC</text>
+<text x="195" y="321" font-size="13" fill="#475569" text-anchor="middle">Talk only through a controlled channel</text>
+<rect x="390" y="55" width="350" height="280" rx="10" fill="#e0e7ff" stroke="#6366f1" stroke-width="2.5"/>
+<text x="565.0" y="80" font-size="15" fill="#3730a3" text-anchor="middle" font-weight="bold">Threads in one process</text>
+<text x="410" y="122" font-size="15" fill="#0f172a" text-anchor="start" font-weight="bold">T1</text>
+<text x="410" y="170" font-size="15" fill="#0f172a" text-anchor="start" font-weight="bold">T2</text>
+<rect x="440" y="99" width="85" height="36" rx="6" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="482.5" y="121.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Running</text>
+<rect x="529" y="99" width="110" height="36" rx="6" fill="#f59e0b" stroke="none" stroke-width="2"/>
+<text x="584.0" y="121.55" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold">Waiting (I/O)</text>
+<rect x="643" y="99" width="80" height="36" rx="6" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="683.0" y="121.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Running</text>
+<rect x="440" y="147" width="283" height="36" rx="6" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="581.5" y="169.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Running</text>
+<line x1="440" y1="197" x2="723" y2="197" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="580" y="222" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="bold">T1 waits, T2 continues</text>
+<rect x="410" y="255" width="60" height="44" rx="6" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="440.0" y="281.9" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">T1</text>
+<rect x="500" y="255" width="130" height="44" rx="6" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="565.0" y="281.9" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">Shared memory</text>
+<rect x="660" y="255" width="60" height="44" rx="6" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="690.0" y="281.9" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">T2</text>
+<line x1="470" y1="277" x2="498" y2="277" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<line x1="660" y1="277" x2="632" y2="277" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="565" y="321" font-size="13" fill="#475569" text-anchor="middle">Fast, but a bug can hurt every thread</text>
+</svg>

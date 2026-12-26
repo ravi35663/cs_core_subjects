@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="720" height="420" fill="#ffffff"/>
+<text x="360" y="32" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">A process: one container the OS can manage</text>
+<rect x="260" y="50" width="200" height="50" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.5"/>
+<text x="360.0" y="81.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Operating system</text>
+<line x1="360" y1="100" x2="84" y2="138" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="20" y="140" width="128" height="36" rx="6" fill="#f59e0b" stroke="none" stroke-width="2"/>
+<text x="84.0" y="162.9" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="bold">Execution</text>
+<line x1="360" y1="100" x2="222" y2="138" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="158" y="140" width="128" height="36" rx="6" fill="#f59e0b" stroke="none" stroke-width="2"/>
+<text x="222.0" y="162.9" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="bold">Scheduling</text>
+<line x1="360" y1="100" x2="360" y2="138" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="296" y="140" width="128" height="36" rx="6" fill="#f59e0b" stroke="none" stroke-width="2"/>
+<text x="360.0" y="162.9" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="bold">Protection</text>
+<line x1="360" y1="100" x2="498" y2="138" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="434" y="140" width="128" height="36" rx="6" fill="#f59e0b" stroke="none" stroke-width="2"/>
+<text x="498.0" y="162.9" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="bold">Tracking</text>
+<line x1="360" y1="100" x2="636" y2="138" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="572" y="140" width="128" height="36" rx="6" fill="#f59e0b" stroke="none" stroke-width="2"/>
+<text x="636.0" y="162.9" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="bold">Cleanup</text>
+<rect x="20" y="200" width="680" height="170" rx="10" fill="#e0e7ff" stroke="#6366f1" stroke-width="2.5"/>
+<text x="360.0" y="225" font-size="15" fill="#3730a3" text-anchor="middle" font-weight="bold">Process (running program)</text>
+<rect x="40" y="240" width="120" height="42" rx="6" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="100.0" y="265.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">PID</text>
+<rect x="170" y="240" width="120" height="42" rx="6" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="230.0" y="265.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Address space</text>
+<rect x="300" y="240" width="120" height="42" rx="6" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="360.0" y="265.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Code</text>
+<rect x="430" y="240" width="120" height="42" rx="6" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="490.0" y="265.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Data</text>
+<rect x="560" y="240" width="120" height="42" rx="6" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="620.0" y="265.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Heap</text>
+<rect x="40" y="296" width="120" height="42" rx="6" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="100.0" y="321.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Stack</text>
+<rect x="170" y="296" width="120" height="42" rx="6" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="230.0" y="321.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Open files</text>
+<rect x="300" y="296" width="120" height="42" rx="6" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="360.0" y="321.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">CPU registers</text>
+<rect x="430" y="296" width="120" height="42" rx="6" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="490.0" y="321.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Credentials</text>
+<rect x="560" y="296" width="120" height="42" rx="6" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="620.0" y="321.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Sched. state</text>
+<rect x="130" y="388" width="16" height="16" rx="3" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="152" y="401" font-size="14" fill="#0f172a" text-anchor="start">What it contains</text>
+<rect x="300" y="388" width="16" height="16" rx="3" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="322" y="401" font-size="14" fill="#0f172a" text-anchor="start">Execution state</text>
+<rect x="470" y="388" width="16" height="16" rx="3" fill="#f59e0b" stroke="none" stroke-width="2"/>
+<text x="492" y="401" font-size="14" fill="#0f172a" text-anchor="start">What the OS does</text>
+</svg>

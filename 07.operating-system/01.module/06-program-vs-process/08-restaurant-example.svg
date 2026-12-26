@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="405" viewBox="0 0 820 405" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="820" height="405" fill="#ffffff"/>
+<text x="410" y="32" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="bold">One recipe, two kitchens, many cooks</text>
+<rect x="300" y="50" width="220" height="60" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2.5"/>
+<text x="410.0" y="76.0" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Recipe book</text>
+<text x="410.0" y="98.0" font-size="13" fill="#334155" text-anchor="middle">program: only stored</text>
+<line x1="300" y1="90" x2="195" y2="146" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<line x1="520" y1="90" x2="625" y2="146" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="20" y="150" width="340" height="235" rx="10" fill="#e0e7ff" stroke="#6366f1" stroke-width="2.5"/>
+<text x="190" y="174" font-size="15" fill="#3730a3" text-anchor="middle" font-weight="bold">Kitchen A (process)</text>
+<rect x="35" y="188" width="150" height="90" rx="10" fill="#ffffff" stroke="#22c55e" stroke-width="2"/>
+<text x="110" y="208" font-size="13" fill="#166534" text-anchor="middle" font-weight="bold">Cook 1 (thread)</text>
+<rect x="45" y="218" width="130" height="24" rx="6" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="110.0" y="234.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Boils pasta</text>
+<text x="110" y="264" font-size="12" fill="#475569" text-anchor="middle">own notepad + step</text>
+<line x1="110" y1="278" x2="110" y2="300" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="195" y="188" width="150" height="90" rx="10" fill="#ffffff" stroke="#22c55e" stroke-width="2"/>
+<text x="270" y="208" font-size="13" fill="#166534" text-anchor="middle" font-weight="bold">Cook 2 (thread)</text>
+<rect x="205" y="218" width="130" height="24" rx="6" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="270.0" y="234.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Makes sauce</text>
+<text x="270" y="264" font-size="12" fill="#475569" text-anchor="middle">own notepad + step</text>
+<line x1="270" y1="278" x2="270" y2="300" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="35" y="303" width="310" height="68" rx="10" fill="#ffffff" stroke="#3b82f6" stroke-width="2"/>
+<text x="190" y="322" font-size="13" fill="#1d4ed8" text-anchor="middle" font-weight="bold">Shared by both cooks</text>
+<rect x="45" y="331" width="94" height="30" rx="6" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="92.0" y="350.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Counter</text>
+<rect x="143" y="331" width="94" height="30" rx="6" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="190.0" y="350.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Fridge</text>
+<rect x="241" y="331" width="94" height="30" rx="6" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="288.0" y="350.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Recipe</text>
+<rect x="460" y="150" width="340" height="235" rx="10" fill="#e0e7ff" stroke="#6366f1" stroke-width="2.5"/>
+<text x="630" y="174" font-size="15" fill="#3730a3" text-anchor="middle" font-weight="bold">Kitchen B (process)</text>
+<rect x="475" y="188" width="150" height="90" rx="10" fill="#ffffff" stroke="#22c55e" stroke-width="2"/>
+<text x="550" y="208" font-size="13" fill="#166534" text-anchor="middle" font-weight="bold">Cook 1 (thread)</text>
+<rect x="485" y="218" width="130" height="24" rx="6" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="550.0" y="234.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Boils pasta</text>
+<text x="550" y="264" font-size="12" fill="#475569" text-anchor="middle">own notepad + step</text>
+<line x1="550" y1="278" x2="550" y2="300" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="635" y="188" width="150" height="90" rx="10" fill="#ffffff" stroke="#22c55e" stroke-width="2"/>
+<text x="710" y="208" font-size="13" fill="#166534" text-anchor="middle" font-weight="bold">Cook 2 (thread)</text>
+<rect x="645" y="218" width="130" height="24" rx="6" fill="#22c55e" stroke="none" stroke-width="2"/>
+<text x="710.0" y="234.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Makes sauce</text>
+<text x="710" y="264" font-size="12" fill="#475569" text-anchor="middle">own notepad + step</text>
+<line x1="710" y1="278" x2="710" y2="300" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="475" y="303" width="310" height="68" rx="10" fill="#ffffff" stroke="#3b82f6" stroke-width="2"/>
+<text x="630" y="322" font-size="13" fill="#1d4ed8" text-anchor="middle" font-weight="bold">Shared by both cooks</text>
+<rect x="485" y="331" width="94" height="30" rx="6" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="532.0" y="350.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Counter</text>
+<rect x="583" y="331" width="94" height="30" rx="6" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="630.0" y="350.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Fridge</text>
+<rect x="681" y="331" width="94" height="30" rx="6" fill="#3b82f6" stroke="none" stroke-width="2"/>
+<text x="728.0" y="350.55" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">Recipe</text>
+<line x1="410" y1="235" x2="456" y2="235" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<line x1="410" y1="235" x2="364" y2="235" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="410" y="218" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold">Phone (IPC)</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="408" viewBox="0 0 760 408" font-family="Chalkboard SE, Comic Sans MS, Segoe Print, Comic Neue, cursive">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="760" height="408" fill="#ffffff"/>
+<text x="380" y="38" font-size="24" fill="#0f172a" text-anchor="middle" font-weight="bold">Two cores, four processes</text>
+<path d="M230.0,49 Q380,46 530.0,49" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(26 105) scale(1.16667)" fill="none" stroke="#16a34a" stroke-width="1.71" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v2" /><path d="M12 2v2" /><path d="M17 20v2" /><path d="M17 2v2" /><path d="M2 12h2" /><path d="M2 17h2" /><path d="M2 7h2" /><path d="M20 12h2" /><path d="M20 17h2" /><path d="M20 7h2" /><path d="M7 20v2" /><path d="M7 2v2" /><rect x="4" y="4" width="16" height="16" rx="2" /><rect x="8" y="8" width="8" height="8" rx="1" /></g>
+<text x="64" y="125" font-size="16" fill="#15803d" text-anchor="start" font-weight="bold">Core 1</text>
+<rect x="140" y="96" width="138" height="46" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+<text x="209.0" y="125.0" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">P1</text>
+<rect x="288" y="96" width="138" height="46" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+<text x="357.0" y="125.0" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">P3</text>
+<rect x="436" y="96" width="138" height="46" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+<text x="505.0" y="125.0" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">P1</text>
+<rect x="584" y="96" width="138" height="46" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+<text x="653.0" y="125.0" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">P3</text>
+<g transform="translate(26 165) scale(1.16667)" fill="none" stroke="#16a34a" stroke-width="1.71" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v2" /><path d="M12 2v2" /><path d="M17 20v2" /><path d="M17 2v2" /><path d="M2 12h2" /><path d="M2 17h2" /><path d="M2 7h2" /><path d="M20 12h2" /><path d="M20 17h2" /><path d="M20 7h2" /><path d="M7 20v2" /><path d="M7 2v2" /><rect x="4" y="4" width="16" height="16" rx="2" /><rect x="8" y="8" width="8" height="8" rx="1" /></g>
+<text x="64" y="185" font-size="16" fill="#15803d" text-anchor="start" font-weight="bold">Core 2</text>
+<rect x="140" y="156" width="138" height="46" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+<text x="209.0" y="185.0" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">P2</text>
+<rect x="288" y="156" width="138" height="46" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+<text x="357.0" y="185.0" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">P4</text>
+<rect x="436" y="156" width="138" height="46" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+<text x="505.0" y="185.0" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">P2</text>
+<rect x="584" y="156" width="138" height="46" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+<text x="653.0" y="185.0" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">P4</text>
+<g transform="translate(26 243) scale(1.16667)" fill="none" stroke="#2563eb" stroke-width="1.71" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2" /><path d="M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2" /><path d="M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8" /><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" /></g>
+<text x="64" y="263" font-size="16" fill="#1d4ed8" text-anchor="start" font-weight="bold">Ready</text>
+<rect x="140" y="234" width="138" height="46" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="209.0" y="263.0" font-size="17" fill="#1d4ed8" text-anchor="middle" font-weight="bold">P3, P4</text>
+<rect x="288" y="234" width="138" height="46" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="357.0" y="263.0" font-size="17" fill="#1d4ed8" text-anchor="middle" font-weight="bold">P1, P2</text>
+<rect x="436" y="234" width="138" height="46" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="505.0" y="263.0" font-size="17" fill="#1d4ed8" text-anchor="middle" font-weight="bold">P3, P4</text>
+<rect x="584" y="234" width="138" height="46" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="653.0" y="263.0" font-size="17" fill="#1d4ed8" text-anchor="middle" font-weight="bold">P1, P2</text>
+<line x1="283" y1="86" x2="283" y2="290" stroke="#d97706" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="283" y="80" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">switch</text>
+<line x1="431" y1="86" x2="431" y2="290" stroke="#d97706" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="431" y="80" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">switch</text>
+<line x1="579" y1="86" x2="579" y2="290" stroke="#d97706" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="579" y="80" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">switch</text>
+<path class="arr" d="M140,304 L726,304" fill="none" stroke="#64748b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M716.6,298.3 L726,304 L716.6,309.7" fill="none" stroke="#64748b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="722" y="326" font-size="14" fill="#475569" text-anchor="end">time</text>
+<text x="140" y="326" font-size="14" fill="#475569" text-anchor="start">one block = one time slice</text>
+<rect x="60" y="346" width="640" height="44" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+<text x="380.0" y="374" font-size="17" fill="#b45309" text-anchor="middle" font-weight="bold">Fast switching makes all four seem to run together.</text>
+<g transform="translate(75 355) scale(1.08333)" fill="none" stroke="#d97706" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></g>
+<g transform="translate(659 355) scale(1.08333)" fill="none" stroke="#d97706" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></g>
+</svg>

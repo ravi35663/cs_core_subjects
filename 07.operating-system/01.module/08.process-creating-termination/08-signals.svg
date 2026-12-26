@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="514" viewBox="0 0 820 514" font-family="Chalkboard SE, Comic Sans MS, Segoe Print, Comic Neue, cursive">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><filter id="mark" x="-0.1" y="-0.1" width="1.2" height="1.2" primitiveUnits="objectBoundingBox"><feFlood x="-0.03" y="0.12" width="1.06" height="0.84" flood-color="#fde047"/></filter></defs>
+<rect width="820" height="514" fill="#ffffff"/>
+<text x="410" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Signals control a process</text>
+<path d="M260.0,49 Q410,46 560.0,49" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+<rect x="60" y="78" width="300" height="40" rx="8" fill="#0f172a" stroke="none" stroke-width="2"/>
+<text x="76" y="104" font-size="14" fill="#e2e8f0" font-family="Menlo, Consolas, monospace">$ kill -SIGTERM 1234</text>
+<g transform="translate(396 84) scale(1.16667)" fill="none" stroke="#d97706" stroke-width="1.71" stroke-linecap="round" stroke-linejoin="round"><path d="M10.268 21a2 2 0 0 0 3.464 0" /><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" /></g>
+<path d="M368,118 L552,118" fill="none" stroke="#d97706" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M542.6,112.3 L552,118 L542.6,123.7" fill="none" stroke="#d97706" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="158" y="148" font-size="13" text-anchor="middle" font-weight="bold" fill="#0f172a">signal type</text>
+<text x="232" y="148" font-size="13" text-anchor="middle" font-weight="bold" fill="#0f172a">PID</text>
+<path d="M135,122 v7 H202 v-7" fill="none" stroke="#64748b" stroke-width="2"/>
+<path d="M211,122 v7 H245 v-7" fill="none" stroke="#64748b" stroke-width="2"/>
+<rect x="560" y="72" width="200" height="58" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<g transform="translate(571 84) scale(1.41667)" fill="none" stroke="#2563eb" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round"><path d="M11 10.27 7 3.34" /><path d="m11 13.73-4 6.93" /><path d="M12 22v-2" /><path d="M12 2v2" /><path d="M14 12h8" /><path d="m17 20.66-1-1.73" /><path d="m17 3.34-1 1.73" /><path d="M2 12h2" /><path d="m20.66 17-1.73-1" /><path d="m20.66 7-1.73 1" /><path d="m3.34 17 1.73-1" /><path d="m3.34 7 1.73 1" /><circle cx="12" cy="12" r="2" /><circle cx="12" cy="12" r="8" /></g>
+<text x="616" y="98.0" font-size="16" text-anchor="start" font-weight="bold" fill="#1d4ed8">Process 1234</text>
+<text x="616" y="116.0" font-size="13" text-anchor="start" fill="#0f172a">gets the signal</text>
+<rect x="20" y="170" width="380" height="262" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="226.0" y="200" font-size="19" text-anchor="middle" font-weight="bold" fill="#1d4ed8">The program can catch it</text>
+<line x1="93.76000000000002" y1="208" x2="358.24" y2="208" stroke="#2563eb" stroke-width="2"/>
+<g transform="translate(58.76 181) scale(1.08333)" fill="none" stroke="#2563eb" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><path d="m16 9-5.5 5.5L8 12" /></g>
+<text x="210.0" y="230" font-size="14" text-anchor="middle" fill="#0f172a">It can run its own code first</text>
+<rect x="40" y="246" width="340" height="50" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+<g transform="translate(51 254) scale(1.41667)" fill="none" stroke="#d97706" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round"><path d="M10.268 21a2 2 0 0 0 3.464 0" /><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" /></g>
+<text x="96" y="268.0" font-size="16" text-anchor="start" font-weight="bold" fill="#b45309">SIGTERM</text>
+<text x="96" y="286.0" font-size="13" text-anchor="start" fill="#0f172a">please finish (can clean up)</text>
+<rect x="40" y="306" width="340" height="50" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
+<g transform="translate(51 314) scale(1.41667)" fill="none" stroke="#16a34a" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></g>
+<text x="96" y="328.0" font-size="16" text-anchor="start" font-weight="bold" fill="#15803d">SIGCONT</text>
+<text x="96" y="346.0" font-size="13" text-anchor="start" fill="#0f172a">resume a paused process</text>
+<rect x="40" y="366" width="340" height="50" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<g transform="translate(51 374) scale(1.41667)" fill="none" stroke="#2563eb" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round"><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5" /><path d="M15 12h.01" /><path d="M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1" /><path d="M9 12h.01" /></g>
+<text x="96" y="388.0" font-size="16" text-anchor="start" font-weight="bold" fill="#1d4ed8">SIGCHLD</text>
+<text x="96" y="406.0" font-size="13" text-anchor="start" fill="#0f172a">sent to the parent: child changed state</text>
+<rect x="420" y="170" width="380" height="262" rx="12" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text x="626.0" y="200" font-size="19" text-anchor="middle" font-weight="bold" fill="#b91c1c">The program has no say</text>
+<line x1="504.78000000000003" y1="208" x2="747.22" y2="208" stroke="#dc2626" stroke-width="2"/>
+<g transform="translate(469.78 181) scale(1.08333)" fill="none" stroke="#dc2626" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" /></g>
+<text x="610.0" y="230" font-size="14" text-anchor="middle" fill="#0f172a">Not caught, blocked, or ignored</text>
+<rect x="440" y="246" width="340" height="80" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
+<g transform="translate(451 269) scale(1.41667)" fill="none" stroke="#dc2626" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round"><path d="m15 9-6 6" /><path d="M2.586 16.726A2 2 0 0 1 2 15.312V8.688a2 2 0 0 1 .586-1.414l4.688-4.688A2 2 0 0 1 8.688 2h6.624a2 2 0 0 1 1.414.586l4.688 4.688A2 2 0 0 1 22 8.688v6.624a2 2 0 0 1-.586 1.414l-4.688 4.688a2 2 0 0 1-1.414.586H8.688a2 2 0 0 1-1.414-.586z" /><path d="m9 9 6 6" /></g>
+<text x="496" y="283.0" font-size="16" text-anchor="start" font-weight="bold" fill="#b91c1c">SIGKILL</text>
+<text x="496" y="301.0" font-size="13" text-anchor="start" fill="#0f172a">end now, no cleanup code runs</text>
+<rect x="440" y="336" width="340" height="80" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.8"/>
+<g transform="translate(451 359) scale(1.41667)" fill="none" stroke="#64748b" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="3" width="5" height="18" rx="1" /><rect x="5" y="3" width="5" height="18" rx="1" /></g>
+<text x="496" y="373.0" font-size="16" text-anchor="start" font-weight="bold" fill="#334155">SIGSTOP</text>
+<text x="496" y="391.0" font-size="13" text-anchor="start" fill="#0f172a">pause now</text>
+<rect x="20" y="450" width="780" height="44" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+<text x="410.0" y="478" font-size="17" text-anchor="middle" font-weight="bold" filter="url(#mark)" aria-hidden="true">SIGTERM asks. SIGKILL forces.</text><text x="410.0" y="478" font-size="17" text-anchor="middle" font-weight="bold" fill="#0f172a">SIGTERM asks. SIGKILL forces.</text>
+<g transform="translate(35 459) scale(1.08333)" fill="none" stroke="#d97706" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></g>
+<g transform="translate(759 459) scale(1.08333)" fill="none" stroke="#d97706" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></g>
+</svg>

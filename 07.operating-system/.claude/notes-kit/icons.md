@@ -54,6 +54,8 @@ Line icons are from [Lucide](https://lucide.dev) (ISC licence, see `line-icons.L
 | process | ⚙️ | cog | Process |
 | pcb | 📋 | clipboard-list | PCB, the kernel's record of a process |
 | child | 👶 | baby | Child process |
+| orphan | 🧍 | unlink | Orphan: still running, but its parent is gone |
+| shell | 🐚 | square-terminal | Shell, terminal, command line |
 | thread | 🧵 | spool | Thread |
 | cpu | ⚡ | cpu | CPU, core, execution |
 | memory | 🧠 | memory-stick | RAM, address space |

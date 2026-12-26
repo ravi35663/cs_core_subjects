@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="512" viewBox="0 0 820 512" font-family="Chalkboard SE, Comic Sans MS, Segoe Print, Comic Neue, cursive">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><filter id="mark" x="-0.1" y="-0.1" width="1.2" height="1.2" primitiveUnits="objectBoundingBox"><feFlood x="-0.03" y="0.12" width="1.06" height="0.84" flood-color="#fde047"/></filter></defs>
+<rect width="820" height="512" fill="#ffffff"/>
+<text x="410" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">exec(): same process, new program</text>
+<path d="M212.0,49 Q410,46 608.0,49" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+<rect x="20" y="74" width="300" height="280" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="186.0" y="104" font-size="19" text-anchor="middle" font-weight="bold" fill="#1d4ed8">Before</text>
+<line x1="152.94" y1="112" x2="219.06" y2="112" stroke="#2563eb" stroke-width="2"/>
+<g transform="translate(117.94 85) scale(1.08333)" fill="none" stroke="#2563eb" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M11 10.27 7 3.34" /><path d="m11 13.73-4 6.93" /><path d="M12 22v-2" /><path d="M12 2v2" /><path d="M14 12h8" /><path d="m17 20.66-1-1.73" /><path d="m17 3.34-1 1.73" /><path d="M2 12h2" /><path d="m20.66 17-1.73-1" /><path d="m20.66 7-1.73 1" /><path d="m3.34 17 1.73-1" /><path d="m3.34 7 1.73 1" /><circle cx="12" cy="12" r="2" /><circle cx="12" cy="12" r="8" /></g>
+<rect x="40" y="128" width="260" height="44" rx="8" fill="#eef2ff" stroke="#6366f1" stroke-width="1.8"/>
+<g transform="translate(51 135) scale(1.25)" fill="none" stroke="#6366f1" stroke-width="1.60" stroke-linecap="round" stroke-linejoin="round"><path d="M13 19a4 4 0 0 0-8 0" /><path d="M16 10h2" /><path d="M16 14h2" /><circle cx="9" cy="12" r="3" /><rect x="2" y="5" width="20" height="14" rx="2" /></g>
+<text x="92" y="155.0" font-size="16" text-anchor="start" font-weight="bold" filter="url(#mark)" aria-hidden="true">PID 1201</text><text x="92" y="155.0" font-size="16" text-anchor="start" font-weight="bold" fill="#0f172a">PID 1201</text>
+<rect x="40" y="188" width="260" height="145" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<g transform="translate(52.5 193) scale(0.791667)" fill="none" stroke="#2563eb" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M15 12h-5" /><path d="M15 8h-5" /><path d="M19 17V5a2 2 0 0 0-2-2H4" /><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></g>
+<text x="82" y="207.5" font-size="14" text-anchor="start" fill="#1d4ed8">shell code</text>
+<line x1="40" y1="217" x2="300" y2="217" stroke="#2563eb" stroke-width="1"/>
+<g transform="translate(52.5 222) scale(0.791667)" fill="none" stroke="#2563eb" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v16a2 2 0 0 0 2 2h16" /><path d="M18 17V9" /><path d="M13 17V5" /><path d="M8 17v-3" /></g>
+<text x="82" y="236.5" font-size="14" text-anchor="start" fill="#1d4ed8">shell data</text>
+<line x1="40" y1="246" x2="300" y2="246" stroke="#2563eb" stroke-width="1"/>
+<g transform="translate(52.5 251) scale(0.791667)" fill="none" stroke="#2563eb" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3z" /><path d="m7 16.5-4.74-2.85" /><path d="m7 16.5 5-3" /><path d="M7 16.5v5.17" /><path d="M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5z" /><path d="m17 16.5-5-3" /><path d="m17 16.5 4.74-2.85" /><path d="M17 16.5v5.17" /><path d="M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0z" /><path d="M12 8 7.26 5.15" /><path d="m12 8 4.74-2.85" /><path d="M12 13.5V8" /></g>
+<text x="82" y="265.5" font-size="14" text-anchor="start" fill="#1d4ed8">shell heap</text>
+<line x1="40" y1="275" x2="300" y2="275" stroke="#2563eb" stroke-width="1"/>
+<g transform="translate(52.5 280) scale(0.791667)" fill="none" stroke="#2563eb" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" /><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" /><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></g>
+<text x="82" y="294.5" font-size="14" text-anchor="start" fill="#1d4ed8">shell stack</text>
+<line x1="40" y1="304" x2="300" y2="304" stroke="#2563eb" stroke-width="1"/>
+<g transform="translate(52.5 309) scale(0.791667)" fill="none" stroke="#2563eb" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h.01" /><path d="M3 12h.01" /><path d="M3 19h.01" /><path d="M8 5h13" /><path d="M8 12h13" /><path d="M8 19h13" /></g>
+<text x="82" y="323.5" font-size="14" text-anchor="start" fill="#1d4ed8">shell arguments, environment</text>
+<rect x="500" y="74" width="300" height="280" rx="12" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+<text x="666.0" y="104" font-size="19" text-anchor="middle" font-weight="bold" fill="#15803d">After</text>
+<line x1="638.45" y1="112" x2="693.55" y2="112" stroke="#16a34a" stroke-width="2"/>
+<g transform="translate(603.45 85) scale(1.08333)" fill="none" stroke="#16a34a" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M11 10.27 7 3.34" /><path d="m11 13.73-4 6.93" /><path d="M12 22v-2" /><path d="M12 2v2" /><path d="M14 12h8" /><path d="m17 20.66-1-1.73" /><path d="m17 3.34-1 1.73" /><path d="M2 12h2" /><path d="m20.66 17-1.73-1" /><path d="m20.66 7-1.73 1" /><path d="m3.34 17 1.73-1" /><path d="m3.34 7 1.73 1" /><circle cx="12" cy="12" r="2" /><circle cx="12" cy="12" r="8" /></g>
+<rect x="520" y="128" width="260" height="44" rx="8" fill="#eef2ff" stroke="#6366f1" stroke-width="1.8"/>
+<g transform="translate(531 135) scale(1.25)" fill="none" stroke="#6366f1" stroke-width="1.60" stroke-linecap="round" stroke-linejoin="round"><path d="M13 19a4 4 0 0 0-8 0" /><path d="M16 10h2" /><path d="M16 14h2" /><circle cx="9" cy="12" r="3" /><rect x="2" y="5" width="20" height="14" rx="2" /></g>
+<text x="572" y="155.0" font-size="16" text-anchor="start" font-weight="bold" filter="url(#mark)" aria-hidden="true">PID 1201</text><text x="572" y="155.0" font-size="16" text-anchor="start" font-weight="bold" fill="#0f172a">PID 1201</text>
+<rect x="520" y="188" width="260" height="145" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.6"/>
+<g transform="translate(532.5 193) scale(0.791667)" fill="none" stroke="#16a34a" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M15 12h-5" /><path d="M15 8h-5" /><path d="M19 17V5a2 2 0 0 0-2-2H4" /><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></g>
+<text x="562" y="207.5" font-size="14" text-anchor="start" fill="#15803d">ls code</text>
+<line x1="520" y1="217" x2="780" y2="217" stroke="#16a34a" stroke-width="1"/>
+<g transform="translate(532.5 222) scale(0.791667)" fill="none" stroke="#16a34a" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v16a2 2 0 0 0 2 2h16" /><path d="M18 17V9" /><path d="M13 17V5" /><path d="M8 17v-3" /></g>
+<text x="562" y="236.5" font-size="14" text-anchor="start" fill="#15803d">ls data</text>
+<line x1="520" y1="246" x2="780" y2="246" stroke="#16a34a" stroke-width="1"/>
+<g transform="translate(532.5 251) scale(0.791667)" fill="none" stroke="#16a34a" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3z" /><path d="m7 16.5-4.74-2.85" /><path d="m7 16.5 5-3" /><path d="M7 16.5v5.17" /><path d="M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5z" /><path d="m17 16.5-5-3" /><path d="m17 16.5 4.74-2.85" /><path d="M17 16.5v5.17" /><path d="M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0z" /><path d="M12 8 7.26 5.15" /><path d="m12 8 4.74-2.85" /><path d="M12 13.5V8" /></g>
+<text x="562" y="265.5" font-size="14" text-anchor="start" fill="#15803d">ls heap</text>
+<line x1="520" y1="275" x2="780" y2="275" stroke="#16a34a" stroke-width="1"/>
+<g transform="translate(532.5 280) scale(0.791667)" fill="none" stroke="#16a34a" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" /><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" /><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></g>
+<text x="562" y="294.5" font-size="14" text-anchor="start" fill="#15803d">ls stack</text>
+<line x1="520" y1="304" x2="780" y2="304" stroke="#16a34a" stroke-width="1"/>
+<g transform="translate(532.5 309) scale(0.791667)" fill="none" stroke="#16a34a" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h.01" /><path d="M3 12h.01" /><path d="M3 19h.01" /><path d="M8 5h13" /><path d="M8 12h13" /><path d="M8 19h13" /></g>
+<text x="562" y="323.5" font-size="14" text-anchor="start" fill="#15803d">new arguments, environment</text>
+<path d="M330,150 L490,150" fill="none" stroke="#6366f1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M480.6,144.3 L490,150 L480.6,155.7" fill="none" stroke="#6366f1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="410" y="138" font-size="13" text-anchor="middle" font-weight="bold" fill="#0f172a">stays the same</text>
+<g transform="translate(393 201) scale(1.41667)" fill="none" stroke="#16a34a" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><path d="M6 12c0-1.7.7-3.2 1.8-4.2" /><circle cx="12" cy="12" r="2" /><path d="M18 12c0 1.7-.7 3.2-1.8 4.2" /></g>
+<path d="M330,260 L490,260" fill="none" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M480.6,254.3 L490,260 L480.6,265.7" fill="none" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="410" y="250" font-size="13" text-anchor="middle" font-weight="bold" fill="#0f172a">exec("ls")</text>
+<text x="410" y="282" font-size="13" text-anchor="middle" font-weight="bold" fill="#0f172a">all replaced</text>
+<rect x="20" y="370" width="380" height="60" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+<g transform="translate(35 381) scale(1.58333)" fill="none" stroke="#16a34a" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><path d="m16 9-5.5 5.5L8 12" /></g>
+<text x="86" y="395" font-size="16" text-anchor="start" font-weight="bold" fill="#15803d">If exec works</text>
+<text x="86" y="417" font-size="14" text-anchor="start" fill="#0f172a">It never returns to the old code.</text>
+<rect x="420" y="370" width="380" height="60" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<g transform="translate(435 381) scale(1.58333)" fill="none" stroke="#dc2626" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><path d="m15 9-6 6" /><path d="m9 9 6 6" /></g>
+<text x="486" y="395" font-size="16" text-anchor="start" font-weight="bold" fill="#b91c1c">If exec returns</text>
+<text x="486" y="417" font-size="14" text-anchor="start" fill="#0f172a">It failed (-1). The old code goes on.</text>
+<rect x="20" y="448" width="780" height="44" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+<text x="410.0" y="476" font-size="17" text-anchor="middle" font-weight="bold" fill="#b45309">fork creates a process. exec changes the program inside it.</text>
+<g transform="translate(35 457) scale(1.08333)" fill="none" stroke="#d97706" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></g>
+<g transform="translate(759 457) scale(1.08333)" fill="none" stroke="#d97706" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></g>
+</svg>

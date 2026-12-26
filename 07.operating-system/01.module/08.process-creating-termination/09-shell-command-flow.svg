@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="732" viewBox="0 0 820 732" font-family="Chalkboard SE, Comic Sans MS, Segoe Print, Comic Neue, cursive">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><filter id="mark" x="-0.1" y="-0.1" width="1.2" height="1.2" primitiveUnits="objectBoundingBox"><feFlood x="-0.03" y="0.12" width="1.06" height="0.84" flood-color="#fde047"/></filter></defs>
+<rect width="820" height="732" fill="#ffffff"/>
+<text x="410" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">What happens when you run ls -l</text>
+<path d="M224.0,49 Q410,46 596.0,49" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+<rect x="20" y="72" width="370" height="578" rx="12" fill="#f8fbff" stroke="#2563eb" stroke-width="2"/>
+<rect x="430" y="232" width="370" height="342" rx="12" fill="#f7fef9" stroke="#16a34a" stroke-width="2"/>
+<g transform="translate(107 87) scale(1.08333)" fill="none" stroke="#2563eb" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m7 11 2-2-2-2" /><path d="M11 13h4" /><rect width="18" height="18" x="3" y="3" rx="2" ry="2" /></g>
+<text x="215" y="106" font-size="18" text-anchor="middle" font-weight="bold" fill="#1d4ed8">Parent: the shell</text>
+<g transform="translate(548 244) scale(1)" fill="none" stroke="#16a34a" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5" /><path d="M15 12h.01" /><path d="M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1" /><path d="M9 12h.01" /></g>
+<text x="632" y="262" font-size="18" text-anchor="middle" font-weight="bold" fill="#15803d">The child</text>
+<circle cx="44" cy="150.0" r="14" fill="#2563eb"/>
+<text x="44" y="155.5" font-size="16" text-anchor="middle" font-weight="bold" fill="#ffffff">1</text>
+<rect x="68" y="124" width="306" height="52" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<g transform="translate(79 133) scale(1.41667)" fill="none" stroke="#2563eb" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round"><path d="M10 8h.01" /><path d="M12 12h.01" /><path d="M14 8h.01" /><path d="M16 12h.01" /><path d="M18 8h.01" /><path d="M6 8h.01" /><path d="M7 16h10" /><path d="M8 12h.01" /><rect width="20" height="16" x="2" y="4" rx="2" /></g>
+<text x="124" y="147.0" font-size="16" text-anchor="start" font-weight="bold" fill="#1d4ed8">You type ls -l</text>
+<text x="124" y="165.0" font-size="13" text-anchor="start" fill="#0f172a">the shell reads the line</text>
+<path d="M221,179 L221,193" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M226.7,183.6 L221,193 L215.3,183.6" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="44" cy="222.0" r="14" fill="#2563eb"/>
+<text x="44" y="227.5" font-size="16" text-anchor="middle" font-weight="bold" fill="#ffffff">2</text>
+<rect x="68" y="196" width="306" height="52" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<g transform="translate(79 205) scale(1.41667)" fill="none" stroke="#2563eb" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round"><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5" /><path d="M15 12h.01" /><path d="M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1" /><path d="M9 12h.01" /></g>
+<text x="124" y="219.0" font-size="16" text-anchor="start" font-weight="bold" fill="#1d4ed8">Shell calls fork()</text>
+<text x="124" y="237.0" font-size="13" text-anchor="start" fill="#0f172a">a child is created</text>
+<path d="M380,222 Q500,190 520,230" fill="none" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M520.9,219.0 L520,230 L510.7,224.2" fill="none" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="462" cy="172" r="14" fill="#16a34a"/>
+<text x="462" y="177.5" font-size="16" text-anchor="middle" font-weight="bold" fill="#ffffff">3</text>
+<text x="484" y="177" font-size="13" text-anchor="start" font-weight="bold" fill="#0f172a">both processes exist now</text>
+<circle cx="454" cy="306.0" r="14" fill="#d97706"/>
+<text x="454" y="311.5" font-size="16" text-anchor="middle" font-weight="bold" fill="#ffffff">4</text>
+<rect x="478" y="280" width="306" height="52" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+<g transform="translate(489 289) scale(1.41667)" fill="none" stroke="#d97706" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" /></g>
+<text x="534" y="303.0" font-size="16" text-anchor="start" font-weight="bold" fill="#b45309">Prepare</text>
+<text x="534" y="321.0" font-size="13" text-anchor="start" fill="#0f172a">redirection, pipes, environment</text>
+<circle cx="454" cy="380.0" r="14" fill="#16a34a"/>
+<text x="454" y="385.5" font-size="16" text-anchor="middle" font-weight="bold" fill="#ffffff">5</text>
+<rect x="478" y="354" width="306" height="52" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
+<g transform="translate(489 363) scale(1.41667)" fill="none" stroke="#16a34a" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><path d="M6 12c0-1.7.7-3.2 1.8-4.2" /><circle cx="12" cy="12" r="2" /><path d="M18 12c0 1.7-.7 3.2-1.8 4.2" /></g>
+<text x="534" y="377.0" font-size="16" text-anchor="start" font-weight="bold" fill="#15803d">exec(ls)</text>
+<text x="534" y="395.0" font-size="13" text-anchor="start" fill="#0f172a">the child becomes ls</text>
+<circle cx="454" cy="454.0" r="14" fill="#16a34a"/>
+<text x="454" y="459.5" font-size="16" text-anchor="middle" font-weight="bold" fill="#ffffff">6</text>
+<rect x="478" y="428" width="306" height="52" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
+<g transform="translate(489 437) scale(1.41667)" fill="none" stroke="#16a34a" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></g>
+<text x="534" y="451.0" font-size="16" text-anchor="start" font-weight="bold" fill="#15803d">ls runs</text>
+<text x="534" y="469.0" font-size="13" text-anchor="start" fill="#0f172a">prints the file list</text>
+<circle cx="454" cy="528.0" r="14" fill="#64748b"/>
+<text x="454" y="533.5" font-size="16" text-anchor="middle" font-weight="bold" fill="#ffffff">8</text>
+<rect x="478" y="502" width="306" height="52" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.8"/>
+<g transform="translate(489 511) scale(1.41667)" fill="none" stroke="#64748b" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round"><path d="m15 9-6 6" /><path d="M2.586 16.726A2 2 0 0 1 2 15.312V8.688a2 2 0 0 1 .586-1.414l4.688-4.688A2 2 0 0 1 8.688 2h6.624a2 2 0 0 1 1.414.586l4.688 4.688A2 2 0 0 1 22 8.688v6.624a2 2 0 0 1-.586 1.414l-4.688 4.688a2 2 0 0 1-1.414.586H8.688a2 2 0 0 1-1.414-.586z" /><path d="m9 9 6 6" /></g>
+<text x="534" y="525.0" font-size="16" text-anchor="start" font-weight="bold" fill="#334155">ls exits</text>
+<text x="534" y="543.0" font-size="13" text-anchor="start" fill="#0f172a">exit status 0</text>
+<path d="M631,335 L631,351" fill="none" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M636.7,341.6 L631,351 L625.3,341.6" fill="none" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M631,409 L631,425" fill="none" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M636.7,415.6 L631,425 L625.3,415.6" fill="none" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M631,483 L631,499" fill="none" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M636.7,489.6 L631,499 L625.3,489.6" fill="none" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M221,251 L221,277" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M226.7,267.6 L221,277 L215.3,267.6" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="44" cy="400" r="14" fill="#d97706"/>
+<text x="44" y="405.5" font-size="16" text-anchor="middle" font-weight="bold" fill="#ffffff">7</text>
+<rect x="68" y="280" width="306" height="240" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+<g transform="translate(201 336) scale(1.66667)" fill="none" stroke="#d97706" stroke-width="1.20" stroke-linecap="round" stroke-linejoin="round"><path d="M5 22h14" /><path d="M5 2h14" /><path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22" /><path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2" /></g>
+<text x="221" y="402" font-size="17" text-anchor="middle" font-weight="bold" fill="#b45309">Shell waits</text>
+<text x="221" y="424" font-size="14" text-anchor="middle" fill="#0f172a">wait() for the foreground command</text>
+<path d="M221,525 L221,567" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M226.7,557.6 L221,567 L215.3,557.6" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M560,558 Q540,601 382,601" fill="none" stroke="#64748b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M391.4,606.7 L382,601 L391.4,595.3" fill="none" stroke="#64748b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="560" y="602" font-size="13" text-anchor="start" font-weight="bold" fill="#0f172a">exit status</text>
+<circle cx="44" cy="601.0" r="14" fill="#2563eb"/>
+<text x="44" y="606.5" font-size="16" text-anchor="middle" font-weight="bold" fill="#ffffff">9</text>
+<rect x="68" y="572" width="306" height="58" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<g transform="translate(79 584) scale(1.41667)" fill="none" stroke="#2563eb" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round"><path d="m7 11 2-2-2-2" /><path d="M11 13h4" /><rect width="18" height="18" x="3" y="3" rx="2" ry="2" /></g>
+<text x="124" y="598.0" font-size="16" text-anchor="start" font-weight="bold" fill="#1d4ed8">Prompt returns</text>
+<text x="124" y="616.0" font-size="13" text-anchor="start" fill="#0f172a">status collected, child reaped</text>
+<rect x="20" y="668" width="780" height="44" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+<text x="410.0" y="696" font-size="17" text-anchor="middle" font-weight="bold" filter="url(#mark)" aria-hidden="true">The shell does not become ls. Its child does.</text><text x="410.0" y="696" font-size="17" text-anchor="middle" font-weight="bold" fill="#0f172a">The shell does not become ls. Its child does.</text>
+<g transform="translate(35 677) scale(1.08333)" fill="none" stroke="#d97706" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></g>
+<g transform="translate(759 677) scale(1.08333)" fill="none" stroke="#d97706" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></g>
+</svg>

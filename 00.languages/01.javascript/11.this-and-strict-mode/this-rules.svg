@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="Arial, sans-serif" font-size="15">
+  <rect width="760" height="420" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+  </defs>
+  <text x="380" y="28" text-anchor="middle" font-size="18" font-weight="bold">How is `this` decided? (check top to bottom)</text>
+
+  <rect x="20" y="50" width="250" height="50" rx="8" fill="#fde2e2" stroke="#333"/>
+  <text x="145" y="72" text-anchor="middle">Arrow function?</text>
+  <text x="145" y="91" text-anchor="middle" font-size="14">(no own this)</text>
+  <rect x="400" y="50" width="340" height="50" rx="8" fill="#eeeeee" stroke="#333"/>
+  <text x="570" y="80" text-anchor="middle">this = outer (lexical) scope's this</text>
+
+  <rect x="20" y="130" width="250" height="50" rx="8" fill="#e2ecfd" stroke="#333"/>
+  <text x="145" y="160" text-anchor="middle">new Fn()</text>
+  <rect x="400" y="130" width="340" height="50" rx="8" fill="#eeeeee" stroke="#333"/>
+  <text x="570" y="160" text-anchor="middle">this = the new object</text>
+
+  <rect x="20" y="210" width="250" height="50" rx="8" fill="#e2fde6" stroke="#333"/>
+  <text x="145" y="240" text-anchor="middle">fn.call / apply / bind(obj)</text>
+  <rect x="400" y="210" width="340" height="50" rx="8" fill="#eeeeee" stroke="#333"/>
+  <text x="570" y="240" text-anchor="middle">this = obj</text>
+
+  <rect x="20" y="290" width="250" height="50" rx="8" fill="#fdf5e2" stroke="#333"/>
+  <text x="145" y="320" text-anchor="middle">obj.method()</text>
+  <rect x="400" y="290" width="340" height="50" rx="8" fill="#eeeeee" stroke="#333"/>
+  <text x="570" y="320" text-anchor="middle">this = obj (object before the dot)</text>
+
+  <rect x="20" y="360" width="250" height="50" rx="8" fill="#f0e2fd" stroke="#333"/>
+  <text x="145" y="390" text-anchor="middle">plain fn()</text>
+  <rect x="400" y="360" width="340" height="50" rx="8" fill="#eeeeee" stroke="#333"/>
+  <text x="570" y="382" text-anchor="middle">strict: undefined</text>
+  <text x="570" y="401" text-anchor="middle">non-strict: global object</text>
+
+  <line x1="270" y1="75" x2="398" y2="75" stroke="#333" marker-end="url(#arr)"/>
+  <line x1="270" y1="155" x2="398" y2="155" stroke="#333" marker-end="url(#arr)"/>
+  <line x1="270" y1="235" x2="398" y2="235" stroke="#333" marker-end="url(#arr)"/>
+  <line x1="270" y1="315" x2="398" y2="315" stroke="#333" marker-end="url(#arr)"/>
+  <line x1="270" y1="385" x2="398" y2="385" stroke="#333" marker-end="url(#arr)"/>
+</svg>
